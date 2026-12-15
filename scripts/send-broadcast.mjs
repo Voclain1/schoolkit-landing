@@ -43,6 +43,10 @@ const CAMPAIGNS = {
     file: "emails/broadcasts/platform-update-2026-10c.html",
     subject: "Your school now has its own web address",
   },
+  "platform-update-2026-12": {
+    file: "emails/broadcasts/platform-update-2026-12.html",
+    subject: "Get your school ready for January, before the Christmas break",
+  },
 };
 
 const AUDIENCE_ID = "93428f81-01f9-42c2-b031-0aed20b410a7";
