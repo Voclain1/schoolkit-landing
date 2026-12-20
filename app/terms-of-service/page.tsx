@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   },
 };
 
-const EFFECTIVE_DATE = "30 October 2026";
+const EFFECTIVE_DATE = "20 December 2026";
 
 const sections: LegalSection[] = [
   {
@@ -29,7 +29,10 @@ const sections: LegalSection[] = [
         <p>
           These Terms of Service govern your school&apos;s use of SchoolKit — the school
           management platform at schoolkit.ng and its associated web and mobile
-          applications. SchoolKit operates from Lagos, Nigeria and can be reached at{" "}
+          applications. SchoolKit is a product of{" "}
+          <strong>Nexagen Platforms Ltd</strong>, a company registered in Nigeria.
+          SchoolKit operates from Lagos,
+          Nigeria and can be reached at{" "}
           <a href="mailto:hello@schoolkit.ng">hello@schoolkit.ng</a>.
         </p>
         <p>

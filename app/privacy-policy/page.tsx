@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   },
 };
 
-const EFFECTIVE_DATE = "30 October 2026";
+const EFFECTIVE_DATE = "20 December 2026";
 
 const sections: LegalSection[] = [
   {
@@ -26,6 +26,11 @@ const sections: LegalSection[] = [
     heading: "Who we are and what this covers",
     body: (
       <>
+        <p>
+          SchoolKit is a product of <strong>Nexagen Platforms Ltd</strong>, a company
+          registered in Nigeria. SchoolKit operates from Lagos, Nigeria and can be
+          reached at <a href="mailto:hello@schoolkit.ng">hello@schoolkit.ng</a>.
+        </p>
         <p>
           SchoolKit is a school management platform built in Lagos, Nigeria for
           private schools across Nigeria and the wider African continent. We help
@@ -50,14 +55,15 @@ const sections: LegalSection[] = [
             &lt;code&gt;.schoolkit.ng, its admission form and its result checker;
           </li>
           <li>
-            <strong>our communications</strong> — the emails, text messages (SMS) and
+            <strong>our communications</strong> — the emails, text messages (SMS), WhatsApp messages and
             app notifications we send to schools, staff and parents on a school&apos;s
             behalf.
           </li>
         </ul>
         <p>
           Throughout this policy, &quot;SchoolKit&quot;, &quot;we&quot;, &quot;us&quot;
-          and &quot;our&quot; mean SchoolKit, operating from Lagos, Nigeria and
+          and &quot;our&quot; mean Nexagen Platforms Ltd, operating SchoolKit from
+          Lagos, Nigeria and
           reachable at <a href="mailto:hello@schoolkit.ng">hello@schoolkit.ng</a>.
         </p>
       </>
@@ -424,6 +430,23 @@ const sections: LegalSection[] = [
           was delivered or bounced. A parent can stop announcement emails with the
           unsubscribe link in each one, or in the parents&apos; site settings.
         </p>
+        <h3>WhatsApp messages</h3>
+        <p>
+          Where a school enables WhatsApp messaging, SchoolKit sends school-related
+          WhatsApp messages on the school&apos;s behalf through the Meta WhatsApp
+          Business Platform — for example fee reminders and invoices, payment
+          confirmations, absence alerts, and results or examination notices — to
+          parents and guardians who have consented to receive them from the school.
+        </p>
+        <p>
+          To deliver these messages, the recipient&apos;s phone number, the message
+          content and delivery status are processed by Meta Platforms as a
+          sub-processor, under Meta&apos;s WhatsApp Business terms. We do not use
+          WhatsApp to send marketing messages without consent. A parent or guardian
+          can opt out at any time by replying STOP to a WhatsApp message or by
+          contacting the school, which controls the contact list and message
+          settings.
+        </p>
         <p>
           Marketing emails from SchoolKit itself — product updates and news
           — are separate, are sent only with consent, and carry an unsubscribe link in
@@ -536,9 +559,12 @@ const sections: LegalSection[] = [
             with opaque references only, never names or message content
           </li>
           <li>
-            <strong>Meta Platforms</strong> (United States, Ireland) and{" "}
-            <strong>Google</strong> (United States) — analytics on this marketing
-            website, only if you accept cookies, and the spreadsheet behind our
+            <strong>Meta Platforms</strong> (United States, Ireland) — delivery of
+            school-related WhatsApp messages through the WhatsApp Business Platform
+            where a school enables it (see{" "}
+            <a href="#communications">Messages we send to parents and staff</a>), and
+            analytics on this marketing website, only if you accept cookies; and{" "}
+            <strong>Google</strong> (United States) — the spreadsheet behind our
             website contact form
           </li>
         </ul>

@@ -49,6 +49,8 @@ export default function Footer() {
         <div className="foot-meta">
           <span>
             © <span id="yr">{new Date().getFullYear()}</span> SchoolKit · schoolkit.ng · Built in Lagos, Nigeria
+            <br />
+            SchoolKit is a product of Nexagen Platforms Ltd.
           </span>
           <span>
             <Link href="/privacy-policy">Privacy Policy</Link> ·{" "}
