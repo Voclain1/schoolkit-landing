@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: `${SITE_URL}/demo` },
-  openGraph: {
+  openGraph: { images: [{ url: "https://schoolkit.ng/opengraph-image" }],
     title: TITLE,
     description: DESCRIPTION,
     url: `${SITE_URL}/demo`,

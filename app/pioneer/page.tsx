@@ -18,7 +18,7 @@ const faqs = [
   ["What happens after I submit my school’s details?", "The SchoolKit team will contact you within two business days to understand your current process and arrange a short walkthrough."],
 ];
 
-export const metadata: Metadata = { title: TITLE, description: DESCRIPTION, alternates: { canonical: URL }, openGraph: { title: TITLE, description: DESCRIPTION, url: URL, type: "website", siteName: "SchoolKit" }, twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION } };
+export const metadata: Metadata = { title: TITLE, description: DESCRIPTION, alternates: { canonical: URL }, openGraph: { images: [{ url: "https://schoolkit.ng/opengraph-image" }], title: TITLE, description: DESCRIPTION, url: URL, type: "website", siteName: "SchoolKit" }, twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION } };
 
 
 const included = [

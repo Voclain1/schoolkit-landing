@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/brand";
 import Link from "next/link";
 import LegalPage, { type LegalSection } from "@/components/LegalPage";
 
@@ -13,8 +14,8 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: "/delete-account" },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: "/delete-account", type: "article" },
+  alternates: { canonical: `${SITE_URL}/delete-account` },
+  openGraph: { images: [{ url: "https://schoolkit.ng/opengraph-image" }], title: TITLE, description: DESCRIPTION, url: `${SITE_URL}/delete-account`, type: "article" },
 };
 
 const EFFECTIVE_DATE = "25 October 2026";
