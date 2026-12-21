@@ -19,8 +19,8 @@ export const metadata: Metadata = {
     "school result computation",
     "WAEC grade calculator",
   ],
-  alternates: { canonical: "/tools/result-calculator" },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: `${SITE_URL}/tools/result-calculator`, type: "website" },
+  alternates: { canonical: `${SITE_URL}/tools/result-calculator` },
+  openGraph: { images: [{ url: "https://schoolkit.ng/opengraph-image" }], title: TITLE, description: DESCRIPTION, url: `${SITE_URL}/tools/result-calculator`, type: "website" },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
 

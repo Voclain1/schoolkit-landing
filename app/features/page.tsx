@@ -8,13 +8,13 @@ import { serializeJsonLd } from "@/lib/json-ld";
 const SITE_URL = "https://schoolkit.ng";
 const TITLE = "School Management System Features | SchoolKit";
 const DESCRIPTION =
-  "Fee collection, result processing and report cards, attendance, a parent portal and student records — the features of SchoolKit, the school management system built for Nigerian schools.";
+  "SchoolKit features for Nigerian schools: fee collection, results and report cards, attendance, a parent portal and student records. See each feature.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: "/features" },
-  openGraph: {
+  alternates: { canonical: `${SITE_URL}/features` },
+  openGraph: { images: [{ url: "https://schoolkit.ng/opengraph-image" }],
     title: TITLE,
     description: DESCRIPTION,
     url: `${SITE_URL}/features`,

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/brand";
 import Link from "next/link";
 import Image from "next/image";
 import { getAllPosts } from "@/lib/posts";
@@ -6,15 +7,15 @@ import { getAllPosts } from "@/lib/posts";
 export const metadata: Metadata = {
   title: "School Management Guides for Nigerian Schools | SchoolKit Blog",
   description:
-    "Practical guides for Nigerian school owners: collecting school fees online, result processing and report cards, choosing school management software, and running a modern private school.",
+    "Guides for Nigerian school owners: collecting fees online, results and report cards, and choosing school management software.",
   alternates: {
-    canonical: "/blog",
+    canonical: `${SITE_URL}/blog`,
   },
   openGraph: {
     title: "School Management Guides for Nigerian Schools | SchoolKit Blog",
     description:
-      "Practical guidance on school fees, AI tutoring, results and running a modern Nigerian school — from the SchoolKit team.",
-    url: "/blog",
+      "Guides for Nigerian school owners: collecting fees online, results and report cards, and choosing school management software.",
+    url: `${SITE_URL}/blog`,
     type: "website",
   },
 };
@@ -32,7 +33,7 @@ export default function BlogIndexPage() {
       <div className="blog-eye">SchoolKit blog</div>
       <h1>Notes on running a modern Nigerian school</h1>
       <p className="blog-index-lede">
-        Fee collection, AI tutoring, results and everything in between — practical
+        Fee collection, results, attendance and everything in between — practical
         guidance for owners, teachers and parents.
       </p>
 

@@ -22,7 +22,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const feature = getFeatureBySlug(slug);
-  if (!feature) return {};
+  if (!feature) return { robots: { index: false, follow: false } };
 
   const url = `${SITE_URL}/features/${feature.slug}`;
 
@@ -30,18 +30,20 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: feature.seoTitle,
     description: feature.seoDescription,
     keywords: feature.keywords,
-    alternates: { canonical: `/features/${feature.slug}` },
+    alternates: { canonical: url },
     openGraph: {
       title: feature.seoTitle,
       description: feature.seoDescription,
       url,
       type: "website",
       siteName: "SchoolKit",
+      images: [{ url: `${SITE_URL}/opengraph-image`, alt: feature.seoTitle }],
     },
     twitter: {
       card: "summary_large_image",
       title: feature.seoTitle,
       description: feature.seoDescription,
+      images: [`${SITE_URL}/opengraph-image`],
     },
   };
 }

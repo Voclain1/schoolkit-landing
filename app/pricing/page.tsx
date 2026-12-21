@@ -6,13 +6,13 @@ import { serializeJsonLd } from "@/lib/json-ld";
 
 const TITLE = "School Management Software Pricing in Nigeria | SchoolKit";
 const DESCRIPTION =
-  "SchoolKit pricing: free for up to 100 students, then from ₦45,000 per term for up to 200 students. Simple per-term plans for Nigerian private schools, no hidden fees.";
+  "SchoolKit pricing in Nigeria: free for up to 100 students, then from ₦45,000 per term. Compare per-term plans for private schools.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: "/pricing" },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: `${SITE_URL}/pricing`, type: "website", siteName: BRAND.name },
+  alternates: { canonical: `${SITE_URL}/pricing` },
+  openGraph: { images: [{ url: "https://schoolkit.ng/opengraph-image" }], title: TITLE, description: DESCRIPTION, url: `${SITE_URL}/pricing`, type: "website", siteName: BRAND.name },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
 

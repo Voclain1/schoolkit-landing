@@ -93,6 +93,8 @@ const organizationJsonLd = {
     addressLocality: BRAND.city,
     addressCountry: "NG",
   },
+  parentOrganization: { "@type": "Organization", name: "Nexagen Platforms Ltd" },
+  // sameAs only once a profile URL is verified as SchoolKit's own (BRAND.sameAs).
   ...(BRAND.sameAs.length > 0 && { sameAs: BRAND.sameAs }),
   contactPoint: {
     "@type": "ContactPoint",

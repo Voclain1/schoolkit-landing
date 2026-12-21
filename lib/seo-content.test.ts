@@ -80,3 +80,36 @@ test("llms.txt lists every feature, tool and post", () => {
   for (const tool of TOOLS) assert.ok(text.includes(`/tools/${tool.slug}`));
   for (const slug of postSlugs) assert.ok(text.includes(`/blog/${slug}`));
 });
+
+test("post and feature meta descriptions are unique and fit search results", () => {
+  const descriptions = [
+    ...getAllPosts().map((post) => post.seoDescription),
+    ...FEATURES.map((feature) => feature.seoDescription),
+  ];
+  assert.equal(new Set(descriptions).size, descriptions.length, "duplicate meta description");
+  for (const description of descriptions) {
+    assert.ok(description.length <= 160, `meta description is ${description.length} chars: ${description}`);
+  }
+});
+
+test("no page claims the AI tutor or WhatsApp messaging is live", () => {
+  // Both are in development / setup (see docs/growth/brand-fact-sheet.md).
+  // Templates *for* WhatsApp are fine; claiming SchoolKit sends on WhatsApp is not.
+  const banned = [
+    /live with pilot schools/i,
+    /rollout underway/i,
+    /rolling out to schools/i,
+    /receipt[^.]*by WhatsApp/i,
+    /notices delivered on WhatsApp/i,
+    /parent communication over WhatsApp/i,
+    /notified automatically when their child is marked absent/i,
+  ];
+  const texts = [
+    ...getAllPosts().map((post) => `${post.seoDescription}\n${post.content}`),
+    ...FEATURES.map((feature) => JSON.stringify(feature)),
+    buildLlmsTxt(),
+  ];
+  for (const text of texts) {
+    for (const pattern of banned) assert.ok(!pattern.test(text), `banned live claim: ${pattern}`);
+  }
+});

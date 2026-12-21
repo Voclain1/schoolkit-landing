@@ -1,19 +1,20 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/brand";
 import Link from "next/link";
 import LegalPage, { type LegalSection } from "@/components/LegalPage";
 
 const TITLE = "Privacy Policy | SchoolKit";
 const DESCRIPTION =
-  "How SchoolKit collects, uses and protects school, student, parent and staff data — written for Nigerian private schools under the Nigeria Data Protection Act 2023.";
+  "How SchoolKit collects, uses and protects school, student, parent and staff data, and the choices you have.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: "/privacy-policy" },
-  openGraph: {
+  alternates: { canonical: `${SITE_URL}/privacy-policy` },
+  openGraph: { images: [{ url: "https://schoolkit.ng/opengraph-image" }],
     title: TITLE,
     description: DESCRIPTION,
-    url: "/privacy-policy",
+    url: `${SITE_URL}/privacy-policy`,
     type: "article",
   },
 };

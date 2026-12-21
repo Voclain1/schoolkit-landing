@@ -7,13 +7,13 @@ import { serializeJsonLd } from "@/lib/json-ld";
 
 const TITLE = "About SchoolKit | School Management Software Built in Nigeria";
 const DESCRIPTION =
-  "SchoolKit is school management software built in Lagos for Nigerian private schools: fees, results, attendance and parent communication, designed for how Nigerian schools actually run.";
+  "About SchoolKit: school management software built in Lagos for Nigerian private schools — fees, results, attendance and a parent portal.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: "/about" },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: `${SITE_URL}/about`, type: "website", siteName: BRAND.name },
+  alternates: { canonical: `${SITE_URL}/about` },
+  openGraph: { images: [{ url: "https://schoolkit.ng/opengraph-image" }], title: TITLE, description: DESCRIPTION, url: `${SITE_URL}/about`, type: "website", siteName: BRAND.name },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
 
@@ -52,8 +52,9 @@ export default function AboutPage() {
           </p>
           <p>
             SchoolKit is built from scratch in Lagos for Nigerian schools. Fees are collected through Paystack by card,
-            transfer or USSD. Results follow the CA and exam structures Nigerian schools use. Receipts and notices reach
-            parents on WhatsApp. And the whole system keeps working offline, then syncs when the connection returns.
+            transfer or USSD. Results follow the CA and exam structures Nigerian schools use. Parents see fees, receipts,
+            results and announcements in the parent portal. And the whole system keeps working offline, then syncs when
+            the connection returns.
           </p>
         </div>
       </section>
