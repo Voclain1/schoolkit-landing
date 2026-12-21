@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/brand";
 import Link from "next/link";
 import LegalPage, { type LegalSection } from "@/components/LegalPage";
 
@@ -8,13 +9,13 @@ import LegalPage, { type LegalSection } from "@/components/LegalPage";
 
 const TITLE = "Data Processing Agreement | SchoolKit";
 const DESCRIPTION =
-  "The agreement between each school and SchoolKit on how SchoolKit processes student, parent and staff data on the school's behalf, under the Nigeria Data Protection Act 2023.";
+  "The data processing agreement between each school and SchoolKit: how student, parent and staff data is processed and protected.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: "/data-processing-agreement" },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: "/data-processing-agreement", type: "article" },
+  alternates: { canonical: `${SITE_URL}/data-processing-agreement` },
+  openGraph: { images: [{ url: "https://schoolkit.ng/opengraph-image" }], title: TITLE, description: DESCRIPTION, url: `${SITE_URL}/data-processing-agreement`, type: "article" },
 };
 
 const EFFECTIVE_DATE = "25 October 2026";

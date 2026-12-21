@@ -248,10 +248,10 @@ export const FEATURES: Feature[] = [
   {
     slug: "school-attendance-software",
     name: "Attendance",
-    summary: "Mark attendance in seconds, see patterns early, and let parents know when a child is absent.",
+    summary: "Mark attendance in seconds, see absence patterns early, and follow up with parents the same day.",
     seoTitle: "School Attendance Management Software in Nigeria | SchoolKit",
     seoDescription:
-      "A digital attendance register for Nigerian schools: mark every class in seconds, alert parents to absences automatically, and keep working offline.",
+      "Digital attendance register for Nigerian schools: mark classes in seconds, spot absence patterns early, follow up same-day, and keep working offline.",
     keywords: [
       "school attendance software Nigeria",
       "student attendance management system",
@@ -261,7 +261,7 @@ export const FEATURES: Feature[] = [
     ],
     h1: "A digital attendance register your teachers will actually use",
     lede:
-      "Mark a class in under a minute, see who is regularly absent before it becomes a problem, and let parents know the same morning — even when the network is down.",
+      "Mark a class in under a minute and see who is regularly absent before it becomes a problem — even when the network is down. The register gives your team the same-morning list to follow up with parents.",
     problems: [
       {
         title: "Paper registers nobody reads",
@@ -282,8 +282,8 @@ export const FEATURES: Feature[] = [
         body: "Everyone starts present; the teacher taps the few who are absent or late and saves.",
       },
       {
-        title: "Absence alerts to parents",
-        body: "Parents are notified automatically when their child is marked absent.",
+        title: "Same-day absence follow-up",
+        body: "See every absence recorded today in one list, so your team can call or message parents the same morning instead of finding out at the PTA meeting.",
       },
       {
         title: "Works offline",
@@ -301,7 +301,7 @@ export const FEATURES: Feature[] = [
     steps: [
       { title: "Teachers open their class", body: "Each class teacher sees only the classes they are assigned." },
       { title: "Mark and save", body: "Tap the absent or late students; everyone else is present." },
-      { title: "Parents are informed", body: "Absence notifications go out and records roll up into reports." },
+      { title: "Follow up same-day", body: "Your team works from today's absence list, and records roll up into reports." },
     ],
     faqs: [
       {
@@ -312,7 +312,7 @@ export const FEATURES: Feature[] = [
       {
         question: "Are parents told when their child is absent?",
         answer:
-          "Yes. When a student is marked absent, their parent is notified automatically so the school and family can follow up the same day.",
+          "SchoolKit records the absence and shows your team today's absence list, so the school can follow up with parents the same day. Automated WhatsApp absence alerts are in setup and are not live yet — we will announce them when schools can switch them on.",
       },
       {
         question: "Does attendance appear on the report card?",
@@ -333,10 +333,10 @@ export const FEATURES: Feature[] = [
   {
     slug: "school-parent-portal",
     name: "Parent Portal & Communication",
-    summary: "Receipts, results and announcements delivered to parents automatically, by WhatsApp and email.",
+    summary: "Fees, receipts, results and announcements in one parent portal, with email announcements.",
     seoTitle: "School Parent Portal & Parent Communication App | SchoolKit",
     seoDescription:
-      "Give parents one place to see fees, receipts, results and announcements. SchoolKit keeps Nigerian parents informed by WhatsApp and email — automatically.",
+      "School parent portal for Nigerian schools: parents see fees, balances, receipts, results and announcements in one secure place. Free on every plan.",
     keywords: [
       "school parent portal Nigeria",
       "school portal Nigeria",
@@ -346,7 +346,7 @@ export const FEATURES: Feature[] = [
     ],
     h1: "Keep every parent informed — without a hundred WhatsApp messages",
     lede:
-      "Fees, receipts, results and school announcements reach parents automatically, and each parent sees only their own children.",
+      "Fees, receipts, results and school announcements in one secure place — and each parent sees only their own children.",
     problems: [
       {
         title: "The class WhatsApp group",
@@ -367,8 +367,8 @@ export const FEATURES: Feature[] = [
         body: "Parents sign in to see their children's invoices, balances, receipts and released results.",
       },
       {
-        title: "Automatic receipts",
-        body: "Every payment sends the parent a receipt — by WhatsApp and email — with no extra work for the bursar.",
+        title: "Digital receipts",
+        body: "Every Paystack payment issues a digital receipt against the student's invoice, visible to the parent in the portal — no screenshot chasing for the bursar.",
       },
       {
         title: "Results delivered digitally",
@@ -386,7 +386,7 @@ export const FEATURES: Feature[] = [
     steps: [
       { title: "Add guardians", body: "Link each parent or guardian to their children's records." },
       { title: "Invite them", body: "Parents receive an invitation and set up their own sign-in." },
-      { title: "They stay informed", body: "Receipts, results and announcements reach them automatically." },
+      { title: "They stay informed", body: "Receipts, results and announcements are there whenever they sign in." },
     ],
     faqs: [
       {
@@ -397,7 +397,7 @@ export const FEATURES: Feature[] = [
       {
         question: "Do parents need to install an app?",
         answer:
-          "No. The parent portal works in any web browser, and receipts and notices also reach parents by WhatsApp and email. Native mobile apps are in development.",
+          "No. The parent portal works in any web browser, and announcements can also go by email. WhatsApp messaging for schools is in setup and not live yet. Native mobile apps are in development.",
       },
       {
         question: "Can a parent see other children's results?",

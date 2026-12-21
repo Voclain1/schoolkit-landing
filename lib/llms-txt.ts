@@ -26,7 +26,7 @@ export function buildLlmsTxt(): string {
     "",
     `> ${BRAND.oneLiner}`,
     "",
-    `${BRAND.name} is built in ${BRAND.city}, ${BRAND.country}, specifically for Nigerian private nursery, primary and secondary schools. It handles school fees (invoices, Paystack card/transfer/USSD payments, part payments, digital receipts and outstanding balances), CA and exam result processing with report cards, attendance with parent absence alerts, a parent portal with WhatsApp and email notifications, and student and staff records. It works offline and syncs when the connection returns.`,
+    `${BRAND.name} is built in ${BRAND.city}, ${BRAND.country}, specifically for Nigerian private nursery, primary and secondary schools. It handles school fees (invoices, Paystack card/transfer/USSD payments, part payments, digital receipts and outstanding balances), CA and exam result processing with report cards, attendance records with same-day absence follow-up lists, a parent portal for fees, receipts, results and announcements with email announcements (WhatsApp messaging for schools is in setup, not live yet; an AI tutor is in development, not available), and student and staff records. It works offline and syncs when the connection returns.`,
     "",
     "## Pricing",
     "",

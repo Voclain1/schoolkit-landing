@@ -18,8 +18,8 @@ export const metadata: Metadata = {
     "how to calculate school fees",
     "school fees instalment plan",
   ],
-  alternates: { canonical: "/tools/school-fees-calculator" },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: `${SITE_URL}/tools/school-fees-calculator`, type: "website" },
+  alternates: { canonical: `${SITE_URL}/tools/school-fees-calculator` },
+  openGraph: { images: [{ url: "https://schoolkit.ng/opengraph-image" }], title: TITLE, description: DESCRIPTION, url: `${SITE_URL}/tools/school-fees-calculator`, type: "website" },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
 

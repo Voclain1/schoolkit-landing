@@ -30,7 +30,7 @@ competing for the same query.
 | Parents | school portal Nigeria, school parent portal, parent communication app | `/features/school-parent-portal` |
 | Records | student information system, student management system | `/features/student-information-system` |
 | Price-sensitive | free school management software Nigeria, school management software pricing | `/blog/free-school-management-software-nigeria`, `/blog/school-management-software-pricing-nigeria` |
-| AI | AI tutor WAEC | `/blog/ai-tutor-waec-syllabus` |
+| AI | AI tutor WAEC | `/blog/ai-tutor-waec-syllabus` (guide only — SchoolKit's AI tutor is in development, not live; never claim otherwise) |
 
 Keyword volumes were **not** measured for this pass: the connected Ahrefs plan does
 not include Keywords Explorer. The clusters are based on what competing Nigerian
@@ -55,6 +55,9 @@ Search Console once there is data (see below).
    testimonials. Thin doorway pages hurt rankings.
 
 Rule for every feature page: only features marked "Live now" on the homepage get one.
+WhatsApp messaging for schools is in setup, not live: do not claim WhatsApp receipts,
+reminders or absence alerts until schools can switch it on. `lib/seo-content.test.ts`
+guards both claims and meta-description uniqueness/length (≤160 chars).
 
 ## Technical SEO in place
 

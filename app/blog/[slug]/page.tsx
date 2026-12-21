@@ -13,6 +13,8 @@ import { getFeatureForTags } from "@/lib/features";
 
 const SITE_URL = "https://schoolkit.ng";
 
+export const dynamicParams = false;
+
 // Long posts get a table of contents; short ones read fine without.
 const MIN_TOC_HEADINGS = 5;
 
@@ -27,7 +29,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const post = getPostBySlug(slug);
-  if (!post) return {};
+  if (!post) return { robots: { index: false, follow: false } };
 
   const url = `${SITE_URL}/blog/${post.slug}`;
 
@@ -36,7 +38,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description: post.seoDescription,
     keywords: post.keywords,
     alternates: {
-      canonical: `/blog/${post.slug}`,
+      canonical: url,
     },
     openGraph: {
       title: post.seoTitle,
@@ -48,7 +50,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       tags: post.tags,
       images: [
         {
-          url: post.coverImage,
+          url: `${SITE_URL}${post.coverImage}`,
           alt: post.imageAlt ?? post.title,
         },
       ],
@@ -57,7 +59,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       card: "summary_large_image",
       title: post.seoTitle,
       description: post.seoDescription,
-      images: [post.coverImage],
+      images: [`${SITE_URL}${post.coverImage}`],
     },
   };
 }

@@ -12,14 +12,14 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: "/press" },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: `${SITE_URL}/press`, type: "website", siteName: BRAND.name },
+  alternates: { canonical: `${SITE_URL}/press` },
+  openGraph: { images: [{ url: "https://schoolkit.ng/opengraph-image" }], title: TITLE, description: DESCRIPTION, url: `${SITE_URL}/press`, type: "website", siteName: BRAND.name },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
 
 const SHORT_BOILERPLATE = BRAND.oneLiner;
 
-const LONG_BOILERPLATE = `${BRAND.name} is school management software built in ${BRAND.city} for Nigerian private schools. It brings fee collection, result processing and report cards, attendance, parent communication and student records into one platform designed around how Nigerian schools work: payments through Paystack by card, transfer or USSD, receipts and notices delivered on WhatsApp, CA and exam grading, and an offline mode for when the network drops. ${BRAND.name} is free for schools with up to 100 students, with paid plans from ${formatNaira(45000)} per term. Learn more at schoolkit.ng.`;
+const LONG_BOILERPLATE = `${BRAND.name} is school management software built in ${BRAND.city} for Nigerian private schools. It brings fee collection, result processing and report cards, attendance, parent communication and student records into one platform designed around how Nigerian schools work: payments through Paystack by card, transfer or USSD, digital receipts and a parent portal, CA and exam grading, and an offline mode for when the network drops. ${BRAND.name} is free for schools with up to 100 students, with paid plans from ${formatNaira(45000)} per term. Learn more at schoolkit.ng.`;
 
 export default function PressPage() {
   return (

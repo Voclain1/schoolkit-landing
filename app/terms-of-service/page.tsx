@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/brand";
 import Link from "next/link";
 import LegalPage, { type LegalSection } from "@/components/LegalPage";
 
@@ -9,11 +10,11 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: "/terms-of-service" },
-  openGraph: {
+  alternates: { canonical: `${SITE_URL}/terms-of-service` },
+  openGraph: { images: [{ url: "https://schoolkit.ng/opengraph-image" }],
     title: TITLE,
     description: DESCRIPTION,
-    url: "/terms-of-service",
+    url: `${SITE_URL}/terms-of-service`,
     type: "article",
   },
 };
@@ -97,7 +98,7 @@ const sections: LegalSection[] = [
           <li>Grading and report card generation</li>
           <li>Staff management with roles and permissions</li>
           <li>A finance dashboard covering invoiced, collected and outstanding amounts</li>
-          <li>Parent communication by WhatsApp and email</li>
+          <li>Parent communication through the parent portal and by email, and by WhatsApp where that messaging is enabled for your school</li>
           <li>Offline-capable operation that syncs when connectivity returns</li>
         </ul>
         <p>
