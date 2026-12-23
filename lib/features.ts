@@ -147,6 +147,118 @@ export const FEATURES: Feature[] = [
     tags: ["fees", "fee-collection", "payments", "finance"],
   },
   {
+    slug: "student-wallet",
+    name: "Student Wallet",
+    summary:
+      "Off by default. When your school turns it on, parents can add any amount ahead of fees and the balance carries forward.",
+    seoTitle: "Student Wallet for School Fees in Nigeria | SchoolKit",
+    seoDescription:
+      "Parents add any amount to a student wallet, balances carry forward, and money settles to your school. Off by default — your school chooses.",
+    keywords: [
+      "student wallet Nigeria",
+      "school fees wallet",
+      "pay school fees in advance Nigeria",
+      "school wallet software",
+      "parent wallet for school fees",
+    ],
+    h1: "A student wallet parents can pay into, a little at a time",
+    lede:
+      "The student wallet is off by default. If your school chooses to turn it on, parents can add any amount when they have it — before an invoice is due, or more than an invoice asks for — and the balance stays on the student's record, ready for the next bill.",
+    problems: [
+      {
+        title: "“Can I pay small-small before resumption?”",
+        body: "A parent has ₦20,000 today and will have the rest next month, but there is no invoice yet — so the money stays in their account and resumption week becomes a scramble.",
+      },
+      {
+        title: "Overpayments nobody can trace",
+        body: "A parent pays more than the invoice, or pays twice. The extra sits in the school's bank account with no clear record of which student it belongs to.",
+      },
+      {
+        title: "Balances that vanish between terms",
+        body: "Credit left over from last term lives in a notebook or a spreadsheet, and by the new term nobody is sure it was applied.",
+      },
+    ],
+    capabilities: [
+      {
+        title: "Off by default — your school chooses",
+        body: "No school gets the wallet switched on for them. The school owner or admin turns it on in settings when the school is ready, and can turn it off again. Turning it off stops new top-ups; existing balances stay visible and usable, so no parent's money is stranded.",
+      },
+      {
+        title: "Parents add any amount",
+        body: "When the wallet is on, a parent can add any amount to their child's wallet from the parent portal — a little each week, a full term ahead, or the extra above an invoice. Paying an invoice directly still works exactly as before.",
+      },
+      {
+        title: "Balances carry forward",
+        body: "Money in the wallet does not expire at the end of term. It stays on the student's record and is applied to fees as invoices are issued, oldest balance first, with a full history the school and the parent can both see.",
+      },
+      {
+        title: "The money settles to your school",
+        body: "Top-ups are paid through the same online payment route as fee payments and settle to the school's own bank account. The wallet is a record in SchoolKit of what each student has in credit — SchoolKit does not hold the school's money.",
+      },
+      {
+        title: "A ledger, not a bank account",
+        body: "The wallet is a SchoolKit ledger entry tied to the student, not a bank account in the child's name. No BVN or NIN is needed for the student, and parents do not open any account to use it.",
+      },
+      {
+        title: "Every movement on record",
+        body: "Top-ups, amounts applied to invoices, corrections and refunds are each recorded against the student, so the bursar can answer “where did my money go?” from the record, not from memory.",
+      },
+    ],
+    steps: [
+      { title: "Your school turns it on", body: "The owner or admin switches the student wallet on in settings. Until then, nothing changes for parents." },
+      { title: "Parents add money when they can", body: "From the parent portal, a parent adds any amount to their child's wallet, or pays an invoice directly as usual." },
+      { title: "Balances meet the next invoice", body: "When fees are billed, the wallet balance is applied and the parent sees what is left to pay — or what is still in credit." },
+    ],
+    faqs: [
+      {
+        question: "What is a student wallet?",
+        answer:
+          "A student wallet is a credit balance held on a student's record in SchoolKit. When a school turns it on, parents can add any amount ahead of fees, and that balance is applied to the student's invoices as they are issued. It is a ledger record, not a bank account.",
+      },
+      {
+        question: "Is the student wallet switched on automatically?",
+        answer:
+          "No. The wallet is off by default for every school. The school owner or admin chooses whether to turn it on, and parents only see it once the school has done so.",
+      },
+      {
+        question: "Can parents add any amount, or only the full fee?",
+        answer:
+          "Any amount. A parent can add a little at a time before fees are due, pay a term or more ahead, or leave the extra from an overpayment in the wallet. Parents who prefer to pay each invoice directly can keep doing that.",
+      },
+      {
+        question: "Does the balance carry forward to the next term?",
+        answer:
+          "Yes. Wallet credit stays on the student's record from term to term until it is applied to an invoice or refunded by the school. It is not lost when a term ends.",
+      },
+      {
+        question: "Who holds the money in the wallet?",
+        answer:
+          "The school does. Top-ups settle to the school's own bank account through the same online payment route as fee payments. SchoolKit keeps the record of each student's balance; it does not hold the money.",
+      },
+      {
+        question: "Does my child need a BVN or a bank account?",
+        answer:
+          "No. The wallet is a SchoolKit ledger tied to the student's school record, not a bank account in the child's name, so no BVN or NIN is required for the student.",
+      },
+      {
+        question: "Does each student get a virtual account number?",
+        answer:
+          "Not today. SchoolKit does not currently offer per-student virtual account numbers, and we will not promise them until a payment provider confirms in writing that they work for school students. The wallet works through the parent portal and the school's normal payment routes.",
+      },
+      {
+        question: "What happens if the school turns the wallet off?",
+        answer:
+          "New top-ups stop, but existing balances are not stranded: they remain visible on the student's record and can still be applied to invoices or refunded by the school.",
+      },
+    ],
+    relatedPosts: [
+      "student-wallet-school-fees-nigeria",
+      "how-to-collect-school-fees-online-nigeria",
+      "how-to-reduce-late-fee-payments-nigerian-school",
+    ],
+    tags: ["student-wallet"],
+  },
+  {
     slug: "result-management-software",
     name: "Results & Report Cards",
     summary:

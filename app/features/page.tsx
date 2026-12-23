@@ -8,7 +8,7 @@ import { serializeJsonLd } from "@/lib/json-ld";
 const SITE_URL = "https://schoolkit.ng";
 const TITLE = "School Management System Features | SchoolKit";
 const DESCRIPTION =
-  "SchoolKit features for Nigerian schools: fee collection, results and report cards, attendance, a parent portal and student records. See each feature.";
+  "SchoolKit features for Nigerian schools: fee collection, a student wallet, results and report cards, attendance, a parent portal and records.";
 
 export const metadata: Metadata = {
   title: TITLE,
