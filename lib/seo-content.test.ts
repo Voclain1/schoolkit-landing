@@ -92,6 +92,21 @@ test("post and feature meta descriptions are unique and fit search results", () 
   }
 });
 
+test("student wallet copy stays honest about what it is", () => {
+  // The wallet is a ledger credit, off by default, settling to the school.
+  // It must never be sold as a bank account or a virtual account number.
+  const wallet = FEATURES.find((feature) => feature.slug === "student-wallet");
+  assert.ok(wallet, "student-wallet feature page is missing");
+  const text = JSON.stringify(wallet);
+  assert.match(text, /off by default/i);
+  assert.match(text, /any amount/i);
+  assert.match(text, /carry forward|carries forward/i);
+  assert.match(text, /settles? to (your|the) school/i);
+  assert.match(text, /no BVN/i);
+  assert.match(text, /does not currently offer per-student virtual account/i);
+  assert.doesNotMatch(text, /virtual account (is|are) (included|available|live)/i);
+});
+
 test("no page claims the AI tutor or WhatsApp messaging is live", () => {
   // Both are in development / setup (see docs/growth/brand-fact-sheet.md).
   // Templates *for* WhatsApp are fine; claiming SchoolKit sends on WhatsApp is not.

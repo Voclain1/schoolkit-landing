@@ -47,6 +47,11 @@ const FAQS = [
       "No. The plan price is the price. Online fee payments go through Paystack, which charges its own standard transaction fee on each payment.",
   },
   {
+    question: "Is there an extra charge for the student wallet?",
+    answer:
+      "There is no separate wallet subscription. The student wallet is a school setting — off by default, switched on by the school when it is ready — and top-ups go through the same online payment route as fee payments, so the payment provider's standard transaction charge applies just as it does to an invoice payment. The money settles to the school's own bank account; the wallet is the record of each student's credit balance.",
+  },
+  {
     question: "What happens if our school grows past our plan's limit?",
     answer:
       "You move up to the next plan. Your data, settings and history stay exactly as they are, so there is nothing to re-enter.",
@@ -125,6 +130,20 @@ export default function PricingPage() {
             >
               Ask about pricing on WhatsApp
             </a>
+          </div>
+        </div>
+      </section>
+
+      <section className="feature-sec">
+        <div className="wrap">
+          <h2>Student wallet</h2>
+          <div className="feature-card feature-card-tint pricing-offer">
+            <p>
+              Off by default — your school chooses whether to turn it on. When it is on, parents can add any amount
+              ahead of fees and the balance carries forward from term to term, while the money settles to your
+              school&apos;s own bank account. It is a SchoolKit ledger record, not a bank account, so no BVN is
+              needed for the student. <Link href="/features/student-wallet">How the student wallet works</Link>.
+            </p>
           </div>
         </div>
       </section>
