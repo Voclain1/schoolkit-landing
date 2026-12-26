@@ -53,7 +53,7 @@ export default function AboutPage() {
           <p>
             SchoolKit is built from scratch in Lagos for Nigerian schools. Fees are collected through Paystack by card,
             transfer or USSD. Results follow the CA and exam structures Nigerian schools use. Parents see fees, receipts,
-            results and announcements in the parent portal. And the whole system keeps working offline, then syncs when
+            results and announcements in the parent portal. Offline mode covers supported tasks and syncs when
             the connection returns.
           </p>
         </div>
@@ -82,7 +82,7 @@ export default function AboutPage() {
               <tr><th scope="row">For</th><td>Private nursery, primary and secondary schools in Nigeria</td></tr>
               <tr><th scope="row">Based in</th><td>{BRAND.city}, {BRAND.country}</td></tr>
               <tr><th scope="row">Pricing</th><td>Free up to 100 students; paid plans from ₦45,000 per term (<Link href="/pricing">see pricing</Link>)</td></tr>
-              <tr><th scope="row">Works on</th><td>Any web browser; built to work offline</td></tr>
+              <tr><th scope="row">Works on</th><td>Any web browser; offline mode for supported tasks</td></tr>
               <tr><th scope="row">Contact</th><td><a href={`mailto:${BRAND.email}`}>{BRAND.email}</a></td></tr>
             </tbody>
           </table>

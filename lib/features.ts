@@ -134,7 +134,7 @@ export const FEATURES: Feature[] = [
       {
         question: "How much does school fees software cost in Nigeria?",
         answer:
-          "SchoolKit is free for schools with up to 100 students. Paid plans start at ₦45,000 per term for up to 200 students, which includes Paystack fee collection, receipts, report cards and parent communication.",
+          "SchoolKit is free for schools with up to 100 students. Paid plans start at ₦45,000 per term for up to 200 students, which includes Paystack fee collection, receipts, report cards, the parent portal, private parent inbox and email announcements.",
       },
     ],
     relatedPosts: [
@@ -363,7 +363,7 @@ export const FEATURES: Feature[] = [
     summary: "Mark attendance in seconds, see absence patterns early, and follow up with parents the same day.",
     seoTitle: "School Attendance Management Software in Nigeria | SchoolKit",
     seoDescription:
-      "Digital attendance register for Nigerian schools: mark classes in seconds, spot absence patterns early, follow up same-day, and keep working offline.",
+      "Digital attendance register for Nigerian schools: mark in seconds, spot absence patterns, follow up same-day. Offline mode for supported tasks.",
     keywords: [
       "school attendance software Nigeria",
       "student attendance management system",
@@ -398,7 +398,7 @@ export const FEATURES: Feature[] = [
         body: "See every absence recorded today in one list, so your team can call or message parents the same morning instead of finding out at the PTA meeting.",
       },
       {
-        title: "Works offline",
+        title: "Offline mode for supported tasks",
         body: "Attendance can be marked without internet and syncs automatically once the connection returns.",
       },
       {
@@ -419,7 +419,7 @@ export const FEATURES: Feature[] = [
       {
         question: "Can teachers take attendance without internet?",
         answer:
-          "Yes. SchoolKit is offline-ready: attendance can be marked without a connection and is synced automatically when the internet returns.",
+          "Yes, for supported tasks: attendance can be marked without a connection and is synced automatically when the internet returns. Online payments and sending messages need a connection.",
       },
       {
         question: "Are parents told when their child is absent?",

@@ -26,7 +26,7 @@ export function buildLlmsTxt(): string {
     "",
     `> ${BRAND.oneLiner}`,
     "",
-    `${BRAND.name} is built in ${BRAND.city}, ${BRAND.country}, specifically for Nigerian private nursery, primary and secondary schools. It handles school fees (invoices, Paystack card/transfer/USSD payments, part payments, digital receipts and outstanding balances), CA and exam result processing with report cards, attendance records with same-day absence follow-up lists, a parent portal for fees, receipts, results and announcements with email announcements (WhatsApp messaging for schools is in setup, not live yet; an AI tutor is in development, not available), and student and staff records. It works offline and syncs when the connection returns.`,
+    `${BRAND.name} is built in ${BRAND.city}, ${BRAND.country}, specifically for Nigerian private schools from Creche to SSS. It handles school fees (invoices, Paystack card/transfer/USSD payments, part payments, digital receipts and outstanding balances), CA and exam result processing with report cards, attendance records with same-day absence follow-up lists, a parent portal for fees, receipts, results and announcements with email announcements (WhatsApp messaging for schools is in setup, not live yet; an AI tutor is in development, not available), and student and staff records. Offline mode covers supported tasks and syncs when the connection returns. Staff HR, leave, payroll and payslips are included on paid plans and free for Pioneer schools; the student wallet is off by default and direct bank transfer to the school account can be matched by unique student reference.`,
     "",
     "## Pricing",
     "",

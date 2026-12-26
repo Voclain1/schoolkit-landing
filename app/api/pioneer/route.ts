@@ -39,17 +39,17 @@ export async function POST(request: NextRequest) {
 
   const lead = parsed.data;
   const rows = [
-    ["School", lead.schoolName], ["Town/city", lead.city], ["State", lead.state], ["Contact", lead.name], ["Role", lead.role],
-    ["Work email", lead.email], ["WhatsApp", lead.whatsapp], ["Student population", lead.schoolSizeBand],
-    ["School levels", lead.schoolLevels.join(", ")], ["Current method", lead.currentMethod], ["Biggest challenge", lead.biggestChallenge],
-    ["Preferred time to begin", lead.preferredStart], ["Heard about us via", lead.heardAbout ?? "—"], ["UTM source", lead.utmSource ?? "—"], ["UTM medium", lead.utmMedium ?? "—"],
+    ["School", lead.schoolName], ["Town/city", lead.city], ["State", lead.state || "—"], ["Contact", lead.name], ["Role", lead.role ?? "—"],
+    ["Work email", lead.email ?? "—"], ["WhatsApp", lead.whatsapp], ["Student population", lead.schoolSizeBand],
+    ["School levels", lead.schoolLevels?.join(", ") ?? "—"], ["Current method", lead.currentMethod ?? "—"], ["Biggest challenge", lead.biggestChallenge ?? "—"],
+    ["Preferred time to begin", lead.preferredStart ?? "—"], ["Heard about us via", lead.heardAbout ?? "—"], ["UTM source", lead.utmSource ?? "—"], ["UTM medium", lead.utmMedium ?? "—"],
     ["UTM campaign", lead.utmCampaign ?? "—"], ["UTM content", lead.utmContent ?? "—"],
   ];
   const html = `<h1>New SchoolKit Pioneer lead</h1><table>${rows.map(([label, value]) => `<tr><th align="left">${escapeHtml(label)}</th><td>${escapeHtml(value)}</td></tr>`).join("")}</table><p>Consent recorded: yes.</p>`;
   const idempotencyKey = `pioneer-${createHash("sha256").update(`${lead.email}|${lead.schoolName}|${lead.whatsapp}`).digest("hex").slice(0, 32)}`;
   try {
     const resend = getResendClient();
-    const { error } = await resend.emails.send({ from: RESEND_FROM, to: [process.env.PIONEER_LEADS_TO ?? "hello@schoolkit.ng"], replyTo: lead.email, subject: `Pioneer setup: ${lead.schoolName}`, html }, { idempotencyKey });
+    const { error } = await resend.emails.send({ from: RESEND_FROM, to: [process.env.PIONEER_LEADS_TO ?? "hello@schoolkit.ng"], replyTo: lead.email ?? "hello@schoolkit.ng", subject: `Pioneer setup: ${lead.schoolName}`, html }, { idempotencyKey });
     if (error) { console.error("Pioneer lead persistence failed:", error); return NextResponse.json({ ok: false, error: "We could not save your details. Please try again." }, { status: 502 }); }
     return NextResponse.json({ ok: true });
   } catch (error) {

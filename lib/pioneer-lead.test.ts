@@ -34,3 +34,9 @@ test("records the optional discovery channel only when it is a known option", ()
   assert.equal(validatePioneerLead({ ...valid, heardAbout: "<script>" }).data?.heardAbout, undefined);
   assert.equal(validatePioneerLead({ ...valid, heardAbout: "" }).errors, undefined);
 });
+
+test("accepts the short first-step form (school, location, name, WhatsApp, students)", () => {
+  const result = validatePioneerLead({ schoolName: "Example School", city: "Onne, Rivers", name: "Ada Okafor", whatsapp: "+234 800 000 0000", schoolSizeBand: "601-1200", consent: true });
+  assert.equal(result.errors, undefined);
+  assert.equal(result.data?.schoolName, "Example School");
+});

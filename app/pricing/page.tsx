@@ -44,7 +44,7 @@ const FAQS = [
   {
     question: "Are there hidden fees?",
     answer:
-      "No. The plan price is the price. Online fee payments go through Paystack, which charges its own standard transaction fee on each payment.",
+      "No hidden SchoolKit fees. Paystack transaction charges apply to online payments, and messaging charges apply where your school uses paid messaging. We state both plainly before you subscribe.",
   },
   {
     question: "Is there an extra charge for the student wallet?",
@@ -91,8 +91,7 @@ export default function PricingPage() {
           <div className="eye">Pricing</div>
           <h1>Simple, honest pricing for Nigerian schools</h1>
           <p className="feature-lede">
-            Free for up to 100 students. Paid plans are billed per term, sized by the number of students, with no hidden
-            fees. Pay yearly and save 10%.
+            Free for up to 100 students. Paid plans are billed per term, sized by the number of students, with no hidden SchoolKit fees. Paystack transaction charges apply to online payments. Pay yearly and save 10%.
           </p>
         </div>
       </section>
@@ -153,7 +152,7 @@ export default function PricingPage() {
           <h2>Pioneer offer</h2>
           <div className="feature-card feature-card-tint pricing-offer">
             <p>
-              Pioneer schools get one term free on any paid plan and parent communication free on any plan, and keep
+              Pioneer schools get one term free on any paid plan, the parent portal, private inbox and email announcements free on any plan, and HR and payroll free during the Pioneer programme, and keep
               today&apos;s prices for as long as they stay. <Link href="/pioneer">See the Pioneer Offer</Link>.
             </p>
           </div>
