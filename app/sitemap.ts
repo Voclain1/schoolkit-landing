@@ -10,10 +10,10 @@ import { TOOLS } from "@/lib/tools/catalog";
  * engines to ignore it, while an honest one gets changed pages recrawled sooner.
  */
 const PAGES: Array<{ path: string; updated: string; priority: number; changeFrequency: "weekly" | "monthly" | "yearly" }> = [
-  { path: "", updated: "2026-12-22", priority: 1, changeFrequency: "weekly" },
+  { path: "", updated: "2026-12-27", priority: 1, changeFrequency: "weekly" },
   { path: "/features", updated: "2026-12-23", priority: 0.9, changeFrequency: "monthly" },
-  { path: "/pricing", updated: "2026-12-23", priority: 0.9, changeFrequency: "monthly" },
-  { path: "/pioneer", updated: "2026-09-12", priority: 0.8, changeFrequency: "weekly" },
+  { path: "/pricing", updated: "2026-12-27", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/pioneer", updated: "2026-12-27", priority: 0.8, changeFrequency: "weekly" },
   { path: "/tools", updated: "2026-10-05", priority: 0.7, changeFrequency: "monthly" },
   { path: "/demo", updated: "2026-09-11", priority: 0.7, changeFrequency: "monthly" },
   { path: "/about", updated: "2026-12-22", priority: 0.6, changeFrequency: "monthly" },

@@ -28,10 +28,10 @@ const fraunces = Fraunces({
 
 const TITLE = "School Management Software for Nigerian Schools | SchoolKit";
 const DESCRIPTION =
-  "School management software for Nigerian private schools. Manage fees, results, admissions, parent communication and daily operations in one place.";
+  "School management software for Nigerian private schools, Creche to SSS. Stop chasing fees: instalments, report cards, attendance, parents, HR and payroll in one place. One term free for Pioneer schools.";
 const OG_TITLE = "SchoolKit — Run Your School. Not Your Spreadsheets.";
 const OG_DESCRIPTION =
-  "Fees, results, admissions and everyday school life, together. School management software for Nigerian private schools. Free for up to 100 students.";
+  "Stop chasing fees. Fees and instalments, report cards, attendance, parents and staff payroll together, Creche to SSS. Free for up to 100 students.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

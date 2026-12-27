@@ -19,7 +19,7 @@ export const BRAND = {
   signupUrl: "https://app.schoolkit.ng/staff/signup",
   /** The one-line description to reuse verbatim everywhere. */
   oneLiner:
-    "SchoolKit is school management software for Nigerian private schools: fee collection via Paystack, results and report cards, attendance and a parent portal, built to work offline.",
+    "SchoolKit is school management software for Nigerian private schools from Creche to SSS: fees and instalments, report cards, attendance, a parent portal, staff HR and payroll, with offline mode for supported tasks.",
   category: "School management software",
   country: "Nigeria",
   city: "Lagos",
@@ -29,7 +29,7 @@ export const BRAND = {
    * Official profiles on other sites, for Organization.sameAs. Add each one here as
    * soon as it is claimed (LinkedIn, Crunchbase, Capterra, G2, YouTube, ...).
    */
-  sameAs: [] as string[],
+  sameAs: ["https://www.facebook.com/schoolkitappng", "https://www.instagram.com/schoolkit/"] as string[],
 } as const;
 
 export interface Plan {
@@ -47,14 +47,14 @@ export const PLANS: Plan[] = [
     pricePerTerm: 0,
     maxStudents: 100,
     summary:
-      "Student records, attendance tracking, basic fee tracking, fee collection via Paystack with instant digital receipts, termly report cards on the SchoolKit template, your own school website with a cover photo, welcome and About us, and a parent portal for fees, results and announcements. Pioneer schools also get parent communication free.",
+      "Student records, attendance tracking, basic fee tracking, fee collection via Paystack with instant digital receipts, termly report cards on the SchoolKit template, your own school website with a cover photo, welcome and About us, and a parent portal for fees, results and announcements. Pioneer schools also get the parent portal, private parent inbox and email announcements free.",
   },
   {
     name: "Starter",
     pricePerTerm: 45000,
     maxStudents: 200,
     summary:
-      "Everything in Free, plus report cards with your logo and colours, class positions, year results and AI comment drafts, parent communication, staff management, a finance dashboard, offline mode, and news and quick facts on your school website.",
+      "Everything in Free, plus report cards with your logo and colours, class positions and year results, the parent portal with private inbox and email announcements, staff HR with leave and payroll (free for Pioneer schools), a finance dashboard, offline mode for supported tasks, and news and quick facts on your school website.",
   },
   {
     name: "Growth",
@@ -68,14 +68,14 @@ export const PLANS: Plan[] = [
     pricePerTerm: 180000,
     maxStudents: 1200,
     summary:
-      "Everything in Growth, plus a dedicated account manager, custom report card templates, advanced analytics, API access and your own accent colour on your school website.",
+      "Everything in Growth, plus custom report card templates, advanced analytics and your own accent colour on your school website.",
   },
   {
     name: "Enterprise",
     pricePerTerm: null,
     maxStudents: null,
     summary:
-      "For schools above 1,200 students: everything in Professional, plus a white-label option, custom integrations, an SLA and onboarding support.",
+      "For schools above 1,200 students: everything in Professional, with pricing and onboarding support quoted for your school.",
   },
 ];
 

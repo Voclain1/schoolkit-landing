@@ -251,8 +251,8 @@ const sections: LegalSection[] = [
           shown on our pricing page. Fee collection via Paystack, with digital receipts,
           and termly report cards on the SchoolKit template are available on every plan,
           including Free. Paid plans add report cards with the School&apos;s own logo and
-          colours, class positions, year results and AI comment drafts. The Free plan does
-          not include parent communication, except that pioneer schools get parent
+          colours, class positions and year results. The Free plan does
+          not include the private parent inbox and email announcements, except that pioneer schools get parent
           communication free on any plan.
         </p>
         <ul>
