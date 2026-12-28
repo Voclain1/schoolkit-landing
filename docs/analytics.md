@@ -5,7 +5,7 @@ The site runs two tags side by side:
 | Tag | Where | Purpose |
 | --- | --- | --- |
 | Google Analytics 4 | [components/Analytics.tsx](../components/Analytics.tsx) | Traffic and conversion reporting |
-| Meta Pixel | [components/MetaPixel.tsx](../components/MetaPixel.tsx) | Ad attribution (`PageView`, `Lead`) — unchanged |
+| Meta Pixel + Conversions API | [components/MetaPixel.tsx](../components/MetaPixel.tsx), [lib/meta-capi.ts](../lib/meta-capi.ts) | Ad attribution (`PageView`, `Lead`) |
 
 ## Configuration
 
@@ -188,3 +188,16 @@ cookie banner (`components/CookieConsent.tsx`, choice stored in
 Meta numbers to fall by the share of visitors who decline or never answer;
 that is the cost of asking first. **Cookie settings** in the footer reopens the
 banner. The policy itself is `/cookies`.
+
+## Meta Lead: why Ads Manager showed zero (2026-12-28)
+
+The browser Pixel loads only after cookie **Accept**, so most ad visitors
+never fired `PageView`/`Lead`; weekend campaigns spent with no Website Lead
+recorded. Confirmed pioneer/homepage submissions now also send a server-side
+Conversions API `Lead` (hashed email/phone, `event_id` returned to the browser
+so a loaded Pixel deduplicates). Requires `META_CAPI_ACCESS_TOKEN` in
+production (Events Manager → Settings → Generate access token); without it the
+server event is skipped and logged. Verify in Events Manager → Test events
+with `META_TEST_EVENT_CODE`, submit each form once, and confirm one
+deduplicated `Lead` per submission before relaunching ads. WhatsApp clicks are
+not Leads. The Pixel also no longer double-fires the initial `PageView`.

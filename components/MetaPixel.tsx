@@ -2,7 +2,7 @@
 
 import Script from "next/script";
 import { usePathname } from "next/navigation";
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 
 const PIXEL_ID = "887427910747946";
 
@@ -15,7 +15,11 @@ declare global {
 export default function MetaPixel() {
   const pathname = usePathname();
 
+  const firstPath = useRef(true);
   useEffect(() => {
+    // The inline script below fires the initial PageView; this effect only
+    // covers App Router navigations, otherwise every landing double-counts.
+    if (firstPath.current) { firstPath.current = false; return; }
     window.fbq?.("track", "PageView");
   }, [pathname]);
 
