@@ -49,13 +49,13 @@ export default function PioneerLeadForm() {
     Object.assign(payload, campaign);
     try {
       const response = await fetch("/api/pioneer", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(payload) });
-      const result = await response.json() as { ok?: boolean; ignored?: boolean; error?: string; errors?: Record<string, string> };
+      const result = await response.json() as { ok?: boolean; ignored?: boolean; eventId?: string; error?: string; errors?: Record<string, string> };
       if (!response.ok || !result.ok) { setErrors(result.errors ?? { form: result.error ?? "Please try again." }); setStatus("idle"); return; }
       if (!isConfirmedPioneerSubmission(result)) { form.reset(); setStatus("success"); return; }
       const size = payload.schoolSizeBand as SchoolSizeBand;
       const analytics: AnalyticsParams = { form_id: "pioneer", placement: "lead-form", school_size_band: size, ...campaignParamsFromUrl(window.location.href) };
       trackEvent("pilot_application_submitted", analytics, { includePageContext: false });
-      window.fbq?.("track", "Lead", sanitizeParams({ ...analytics }));
+      window.fbq?.("track", "Lead", sanitizeParams({ ...analytics }), result.eventId ? { eventID: result.eventId } : undefined);
       form.reset(); setStatus("success");
     } catch { setErrors({ form: "We could not submit your details. Check your connection and try again." }); setStatus("idle"); }
   }

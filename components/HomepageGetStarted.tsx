@@ -39,7 +39,7 @@ export default function HomepageGetStarted() {
         body: JSON.stringify({ email, phone, reason, website }),
         signal: controller.signal,
       });
-      const result = await response.json() as { ok?: boolean; error?: string };
+      const result = await response.json() as { ok?: boolean; eventId?: string; error?: string };
       if (!response.ok || result.ok !== true) throw new Error(result.error || "Request was not confirmed");
 
       // Preserve the original Google Sheet sync. Its opaque response cannot
@@ -56,7 +56,7 @@ export default function HomepageGetStarted() {
         setPhoneWarning(Boolean(phone));
       }
       trackEvent("pilot_application_submitted", { form_id: "footer", placement: "homepage-contact", method: "web" });
-      window.fbq?.("track", "Lead", sanitizeParams({ placement: "homepage-contact", method: "web" }));
+      window.fbq?.("track", "Lead", sanitizeParams({ placement: "homepage-contact", method: "web" }), result.eventId ? { eventID: result.eventId } : undefined);
       setReply(contactReply(reason));
       form.reset();
       setStatus("success");

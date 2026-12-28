@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { getResendClient, RESEND_FROM } from "@/lib/resend";
 import { isPioneerHoneypot, validatePioneerLead } from "@/lib/pioneer-lead";
+import { metaLeadInputFromRequest, sendMetaLead } from "@/lib/meta-capi";
 import { checkPioneerRateLimit, DistributedRateLimitError, isPreviewRateLimitProbe, pioneerClientKey } from "@/lib/pioneer-abuse";
 
 export const runtime = "nodejs";
@@ -51,7 +52,11 @@ export async function POST(request: NextRequest) {
     const resend = getResendClient();
     const { error } = await resend.emails.send({ from: RESEND_FROM, to: [process.env.PIONEER_LEADS_TO ?? "hello@schoolkit.ng"], replyTo: lead.email ?? "hello@schoolkit.ng", subject: `Pioneer setup: ${lead.schoolName}`, html }, { idempotencyKey });
     if (error) { console.error("Pioneer lead persistence failed:", error); return NextResponse.json({ ok: false, error: "We could not save your details. Please try again." }, { status: 502 }); }
-    return NextResponse.json({ ok: true });
+    const meta = await sendMetaLead(metaLeadInputFromRequest(request, {
+      email: lead.email, phone: lead.whatsapp,
+      customData: { form_id: "pioneer", placement: "lead-form", school_size_band: lead.schoolSizeBand },
+    }));
+    return NextResponse.json({ ok: true, eventId: meta.eventId });
   } catch (error) {
     console.error("Pioneer lead persistence failed:", error);
     return NextResponse.json({ ok: false, error: "We could not save your details. Please try again." }, { status: 500 });

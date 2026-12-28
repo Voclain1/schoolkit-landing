@@ -3,6 +3,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getResendClient, RESEND_FROM, WAITLIST_AUDIENCE_ID } from "@/lib/resend";
 import { contactReasonLabel, validateContactRequest } from "@/lib/contact-request";
 import { isPioneerHoneypot } from "@/lib/pioneer-lead";
+import { metaLeadInputFromRequest, sendMetaLead } from "@/lib/meta-capi";
 import { checkPioneerRateLimit, pioneerClientKey } from "@/lib/pioneer-abuse";
 
 export const runtime = "nodejs";
@@ -63,7 +64,11 @@ export async function POST(request: NextRequest) {
       console.error("Contact form team email failed:", err);
     }
 
-    return NextResponse.json({ ok: true });
+    const meta = await sendMetaLead(metaLeadInputFromRequest(request, {
+      email, phone: phone || undefined,
+      customData: { form_id: "footer", placement: "homepage-contact", method: "web" },
+    }));
+    return NextResponse.json({ ok: true, eventId: meta.eventId });
   } catch (err) {
     console.error("Contact form failed:", err);
     return NextResponse.json({ ok: false, error: "Something went wrong" }, { status: 500 });
