@@ -4,23 +4,25 @@ import DemoViewTracker from "@/components/DemoViewTracker";
 const SITE_URL = "https://schoolkit.ng";
 const APP_URL = "https://app.schoolkit.ng";
 
-// Hosted on YouTube; embedded through youtube-nocookie.com so no tracking
-// cookies are set until the visitor actually plays the video.
-const VIDEO_ID = "14Ie5eFYbzY";
-const EMBED_SRC = `https://www.youtube-nocookie.com/embed/${VIDEO_ID}?rel=0`;
+// Self-hosted recording of the real admin/setup flow (Dec 30, 2026 cut).
+// Served from public/ so the page sets no third-party cookies at all.
+const VIDEO_ID = "admin-setup-v3-dec30";
+const VIDEO_SRC = "/demo/schoolkit-admin-setup-demo.mp4";
+const VIDEO_POSTER = "/product/schoolkit-dashboard-demo.webp";
 
-// The five steps of the setup wizard, in the order the recording walks them.
+// What the recording walks through, in order.
 const STEPS = [
-  { title: "Basics", body: "Your school's name, address and contact details." },
-  { title: "Logo", body: "Upload your school logo, or skip it for now." },
-  { title: "Invites", body: "Add admin email addresses, or skip and do it later." },
-  { title: "NDPR", body: "Read and accept the data protection terms." },
-  { title: "Complete", body: "Set the academic year, its dates and the current term." },
+  { title: "Create your school", body: "Sign up and set up your school in minutes." },
+  { title: "Classes and term", body: "Your class levels, academic year, term and fees." },
+  { title: "Add students", body: "Bring your students in and place them in the right classes." },
+  { title: "Staff and parents", body: "Invite staff with the right roles and add parents." },
+  { title: "Fees and invoices", body: "See fees, invoices and payments in one place." },
+  { title: "Install the app", body: "Put SchoolKit on your phone's home screen." },
 ];
 
 const TITLE = "SchoolKit Demo — See How SchoolKit Works";
 const DESCRIPTION =
-  "A 2-minute walkthrough of setting up a school on SchoolKit: create the school, run the setup wizard, add students and invite staff.";
+  "A walkthrough of setting up a school on SchoolKit: create the school, set classes, term and fees, add students, invite staff and parents, and install the app.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -47,18 +49,19 @@ export default function DemoPage() {
 
       <div className="demo-intro">
         <h1>See how SchoolKit works</h1>
-        <p>A 2-minute walkthrough of setting up a school, end to end.</p>
+        <p>A walkthrough of setting up a school, end to end.</p>
       </div>
 
       {/* Full-bleed dark band: the video is the page, not a card on it. */}
       <div className="demo-stage" id="demo-stage">
         <div className="demo-stage-in">
-          <iframe
-            src={EMBED_SRC}
-            title="SchoolKit product demo"
-            loading="lazy"
-            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowFullScreen
+          <video
+            src={VIDEO_SRC}
+            poster={VIDEO_POSTER}
+            controls
+            preload="metadata"
+            playsInline
+            aria-label="SchoolKit product demo"
           />
         </div>
       </div>
