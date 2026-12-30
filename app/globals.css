@@ -2765,7 +2765,8 @@
     padding: 0 32px
 }
 
-.demo-stage iframe {
+.demo-stage iframe,
+.demo-stage video {
     display: block;
     width: 100%;
     height: auto;
