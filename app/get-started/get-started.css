@@ -130,3 +130,13 @@
 .pn-shot-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 @media(max-width:900px){.pn-everyday{grid-template-columns:1fr}.pn-shot-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.pn-shot-grid{grid-template-columns:1fr}}
+
+/* Everyday card containment: icon + copy on one row, screenshots full width below.
+   Previously a 3-column grid held 4 children, so the screenshot grid took an
+   auto track and squeezed the copy into a word-per-line column at tablet widths. */
+.pn-everyday{grid-template-columns:auto minmax(0,1fr);align-items:start}
+.pn-everyday>*{min-width:0}
+.pn-everyday .pn-shot-grid{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pn-everyday>.pn-secondary{grid-column:2}
+@media(max-width:900px){.pn-everyday{grid-template-columns:auto minmax(0,1fr)}.pn-everyday>.pn-secondary{grid-column:2}}
+@media(max-width:640px){.pn-everyday{grid-template-columns:minmax(0,1fr)}.pn-everyday .pn-shot-grid{grid-template-columns:minmax(0,1fr)}.pn-everyday>.pn-secondary{grid-column:auto}}
