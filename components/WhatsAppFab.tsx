@@ -1,7 +1,7 @@
 export default function WhatsAppFab() {
   return (
     <a
-      href="https://wa.me/2347049677393?text=Hi%20SchoolKit%2C%20I%27d%20like%20early%20access"
+      href="https://wa.me/2349113058451?text=Hi%20SchoolKit%2C%20I%27d%20like%20early%20access"
       target="_blank"
       rel="noopener noreferrer"
       className="wa-fab"
