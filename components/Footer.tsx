@@ -29,7 +29,7 @@ export default function Footer() {
             <a href="mailto:hello@schoolkit.ng">Contact</a>
           </nav>
           <a
-            href="https://wa.me/2347049677393?text=Hi%20SchoolKit%2C%20I%27d%20like%20a%20school%20walkthrough"
+            href="https://wa.me/2349113058451?text=Hi%20SchoolKit%2C%20I%27d%20like%20a%20school%20walkthrough"
             target="_blank"
             rel="noopener noreferrer"
             className="footer-wa"

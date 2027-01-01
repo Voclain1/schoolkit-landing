@@ -32,7 +32,7 @@ SchoolKit (one word, capital S and K). Never "School Kit" or "Schoolkit".
 | Market | Private schools in Nigeria |
 | Headquarters | Lagos, Nigeria |
 | Email | hello@schoolkit.ng |
-| WhatsApp | +234 704 967 7393 |
+| WhatsApp | +234 911 305 8451 |
 | Deployment | Cloud, web browser; offline mode |
 | Languages | English |
 | Demo video | https://schoolkit.ng/demo |

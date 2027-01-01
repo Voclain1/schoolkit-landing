@@ -68,7 +68,7 @@ export default function LegalPage({
           Questions about this document? Email{" "}
           <a href="mailto:hello@schoolkit.ng">hello@schoolkit.ng</a> or message us on{" "}
           <a
-            href="https://wa.me/2347049677393"
+            href="https://wa.me/2349113058451"
             target="_blank"
             rel="noopener noreferrer"
           >

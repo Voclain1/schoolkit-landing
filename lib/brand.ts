@@ -24,7 +24,7 @@ export const BRAND = {
   country: "Nigeria",
   city: "Lagos",
   email: "hello@schoolkit.ng",
-  whatsapp: "+2347049677393",
+  whatsapp: "+2349113058451",
   /**
    * Official profiles on other sites, for Organization.sameAs. Add each one here as
    * soon as it is claimed (LinkedIn, Crunchbase, Capterra, G2, YouTube, ...).

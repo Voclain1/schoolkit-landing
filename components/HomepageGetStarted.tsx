@@ -101,7 +101,7 @@ export default function HomepageGetStarted() {
                 <p className="sk-fine">By sending, you agree to our <a href="/terms-of-service">Terms of Service</a> and <a href="/privacy-policy">Privacy Policy</a>.</p>
               </form>
             )}
-            <div className="sk-actions"><a href={BRAND.signupUrl} className="sk-text-link">Sign up now <span aria-hidden="true">↗</span></a><a href="https://wa.me/2347049677393?text=Hello%20SchoolKit%2C%20I%27d%20like%20to%20set%20up%20my%20school." className="sk-text-link" data-location="homepage-contact">Talk to us on WhatsApp →</a></div>
+            <div className="sk-actions"><a href={BRAND.signupUrl} className="sk-text-link">Sign up now <span aria-hidden="true">↗</span></a><a href="https://wa.me/2349113058451?text=Hello%20SchoolKit%2C%20I%27d%20like%20to%20set%20up%20my%20school." className="sk-text-link" data-location="homepage-contact">Talk to us on WhatsApp →</a></div>
           </div>
         </div>
       </section>
