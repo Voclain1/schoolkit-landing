@@ -18,6 +18,8 @@ export default function Footer() {
             <Link href="/#how">Getting started</Link>
             <Link href="/#roles">Who it&apos;s for</Link>
             <Link href="/pricing">Pricing</Link>
+            <Link href="/get-started">Get started</Link>
+            <Link href="/refer">Refer &amp; earn</Link>
             <Link href="/tools">Free tools</Link>
             <Link href="/blog">Blog</Link>
             <Link href="/about">About</Link>

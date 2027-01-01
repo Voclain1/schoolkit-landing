@@ -47,14 +47,14 @@ export const PLANS: Plan[] = [
     pricePerTerm: 0,
     maxStudents: 100,
     summary:
-      "Student records, attendance tracking, basic fee tracking, fee collection via Paystack with instant digital receipts, termly report cards on the SchoolKit template, your own school website with a cover photo, welcome and About us, and a parent portal for fees, results and announcements. Pioneer schools also get the parent portal, private parent inbox and email announcements free.",
+      "Student records, attendance tracking, basic fee tracking, fee collection via Paystack with instant digital receipts, termly report cards on the SchoolKit template, your own school website with a cover photo, welcome and About us, and a parent portal for fees, results and announcements, with private inbox and email announcements included free.",
   },
   {
     name: "Starter",
     pricePerTerm: 45000,
     maxStudents: 200,
     summary:
-      "Everything in Free, plus report cards with your logo and colours, class positions and year results, the parent portal with private inbox and email announcements, staff HR with leave and payroll (free for Pioneer schools), a finance dashboard, offline mode for supported tasks, and news and quick facts on your school website.",
+      "Everything in Free, plus report cards with your logo and colours, class positions and year results, staff HR with leave and payroll, a finance dashboard, offline mode for supported tasks, and news and quick facts on your school website.",
   },
   {
     name: "Growth",

@@ -10,23 +10,24 @@ import { TOOLS } from "@/lib/tools/catalog";
  * engines to ignore it, while an honest one gets changed pages recrawled sooner.
  */
 const PAGES: Array<{ path: string; updated: string; priority: number; changeFrequency: "weekly" | "monthly" | "yearly" }> = [
-  { path: "", updated: "2026-12-27", priority: 1, changeFrequency: "weekly" },
-  { path: "/features", updated: "2026-12-23", priority: 0.9, changeFrequency: "monthly" },
-  { path: "/pricing", updated: "2026-12-27", priority: 0.9, changeFrequency: "monthly" },
-  { path: "/pioneer", updated: "2026-12-27", priority: 0.8, changeFrequency: "weekly" },
+  { path: "", updated: "2027-01-01", priority: 1, changeFrequency: "weekly" },
+  { path: "/features", updated: "2027-01-01", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/pricing", updated: "2027-01-01", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/get-started", updated: "2027-01-01", priority: 0.8, changeFrequency: "weekly" },
+  { path: "/refer", updated: "2027-01-01", priority: 0.7, changeFrequency: "weekly" },
   { path: "/tools", updated: "2026-10-05", priority: 0.7, changeFrequency: "monthly" },
-  { path: "/demo", updated: "2026-09-11", priority: 0.7, changeFrequency: "monthly" },
+  { path: "/demo", updated: "2026-12-30", priority: 0.7, changeFrequency: "monthly" },
   { path: "/about", updated: "2026-12-22", priority: 0.6, changeFrequency: "monthly" },
-  { path: "/press", updated: "2026-12-22", priority: 0.5, changeFrequency: "monthly" },
+  { path: "/press", updated: "2027-01-01", priority: 0.5, changeFrequency: "monthly" },
   { path: "/privacy-policy", updated: "2026-12-22", priority: 0.3, changeFrequency: "yearly" },
-  { path: "/terms-of-service", updated: "2026-12-22", priority: 0.3, changeFrequency: "yearly" },
+  { path: "/terms-of-service", updated: "2027-01-01", priority: 0.3, changeFrequency: "yearly" },
   { path: "/data-processing-agreement", updated: "2026-12-22", priority: 0.3, changeFrequency: "yearly" },
   { path: "/cookies", updated: "2026-10-25", priority: 0.2, changeFrequency: "yearly" },
   { path: "/refund-policy", updated: "2026-10-25", priority: 0.2, changeFrequency: "yearly" },
   { path: "/delete-account", updated: "2026-10-25", priority: 0.3, changeFrequency: "yearly" },
 ];
 
-const FEATURES_UPDATED = "2026-12-23";
+const FEATURES_UPDATED = "2027-01-01";
 const TOOLS_UPDATED = "2026-10-05";
 
 export default function sitemap(): MetadataRoute.Sitemap {

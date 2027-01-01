@@ -39,12 +39,12 @@ const FAQS = [
   },
   {
     question: "Is there a discount for paying yearly?",
-    answer: "Yes. Paying for the whole year instead of term by term saves 10%.",
+    answer: "Yes. Paying for the whole year instead of term by term saves 10%. The resumption offer (50% off your first term, for schools registering by 31 January 2027) applies to that first term and does not stack with the yearly discount on the same term.",
   },
   {
     question: "Are there hidden fees?",
     answer:
-      "No hidden SchoolKit fees. Paystack transaction charges apply to online payments, and messaging charges apply where your school uses paid messaging. We state both plainly before you subscribe.",
+      "No hidden SchoolKit fees. Paystack transaction charges apply to online payments. Email and in-app messages to parents are free on every plan; only SMS and WhatsApp messaging are charged, where your school chooses to use them. We state both plainly before you subscribe.",
   },
   {
     question: "Is there an extra charge for the student wallet?",
@@ -149,11 +149,11 @@ export default function PricingPage() {
 
       <section className="feature-sec">
         <div className="wrap">
-          <h2>Pioneer offer</h2>
+          <h2>Start this term for half price</h2>
           <div className="feature-card feature-card-tint pricing-offer">
             <p>
-              Pioneer schools get one term free on any paid plan, the parent portal, private inbox and email announcements free on any plan, and HR and payroll free during the Pioneer programme, and keep
-              today&apos;s prices for as long as they stay. <Link href="/pioneer">See the Pioneer Offer</Link>.
+              Schools that register by 31 January 2027 get free guided setup and 50% off their first term on any paid plan (we may extend the offer). The parent portal, private inbox and email announcements are free on any plan; only SMS and WhatsApp messaging are charged. HR and payroll are
+              included on paid plans. Already agreed a different offer with us? We will honour it — message us. <Link href="/get-started">Get started</Link>.
             </p>
           </div>
         </div>

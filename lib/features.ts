@@ -101,6 +101,10 @@ export const FEATURES: Feature[] = [
         body: "Record cash and direct bank transfers alongside online payments, so the ledger is complete whichever way a parent pays.",
       },
       {
+        title: "Separate accounts by section",
+        body: "Where a school runs sections such as nursery/primary and secondary, each section's fees can settle into that section's own bank account, so the money never mixes.",
+      },
+      {
         title: "Finance dashboard",
         body: "Total invoiced, collected and outstanding for the term, and your collection rate, on one screen for the proprietor.",
       },
@@ -134,7 +138,7 @@ export const FEATURES: Feature[] = [
       {
         question: "How much does school fees software cost in Nigeria?",
         answer:
-          "SchoolKit is free for schools with up to 100 students. Paid plans start at ₦45,000 per term for up to 200 students, which includes Paystack fee collection, receipts, report cards, the parent portal, private parent inbox and email announcements.",
+          "SchoolKit is free for schools with up to 100 students. Paid plans start at ₦45,000 per term for up to 200 students, which includes Paystack fee collection, receipts and report cards. The parent portal, private parent inbox and email announcements are free on every plan, including Free; only SMS and WhatsApp messaging are charged.",
       },
     ],
     relatedPosts: [
@@ -445,7 +449,7 @@ export const FEATURES: Feature[] = [
   {
     slug: "school-parent-portal",
     name: "Parent Portal & Communication",
-    summary: "Fees, receipts, results and announcements in one parent portal, with email announcements.",
+    summary: "Fees, receipts, results and announcements in one parent portal. Private inbox and email announcements are free on every plan.",
     seoTitle: "School Parent Portal & Parent Communication App | SchoolKit",
     seoDescription:
       "School parent portal for Nigerian schools: parents see fees, balances, receipts, results and announcements in one secure place. Free on every plan.",
@@ -491,6 +495,10 @@ export const FEATURES: Feature[] = [
         body: "Send notices to the whole school, a class or a group of parents, and keep them in one place instead of a chat thread.",
       },
       {
+        title: "Parents join by link",
+        body: "Share one link with parents. Each parent fills in their details and their child's name and class, the school approves the match, and the parent account opens. No list of children is ever shown.",
+      },
+      {
         title: "One parent, several children",
         body: "Families with more than one child at the school see them all from one account.",
       },
@@ -519,7 +527,7 @@ export const FEATURES: Feature[] = [
       {
         question: "Is the parent portal free?",
         answer:
-          "Yes. The parent portal is included on every plan, including the Free plan for schools with up to 100 students. It sits on your school's own free website at yourschool.schoolkit.ng.",
+          "Yes. The parent portal, private inbox and email announcements are included free on every plan, including the Free plan for schools with up to 100 students. Only SMS and WhatsApp messaging are charged. It sits on your school's own free website at yourschool.schoolkit.ng.",
       },
       {
         question: "Can parents pay fees from the portal?",
@@ -576,6 +584,14 @@ export const FEATURES: Feature[] = [
       {
         title: "Staff with proper roles",
         body: "Invite teachers, bursars and admins, each with permissions to match their job — a teacher sees their classes, the bursar sees fees.",
+      },
+      {
+        title: "Staff join by link",
+        body: "Share one link with your staff. They fill in their own details, you approve each person with the right role, and their account opens — no collecting emails one by one.",
+      },
+      {
+        title: "Two schools, one administrator",
+        body: "A proprietor running two schools, such as a nursery/primary and a secondary school, can switch between them from one place while students, fees, staff and results stay separate. Included on paid plans.",
       },
       {
         title: "A full history",
