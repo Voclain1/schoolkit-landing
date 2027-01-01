@@ -140,3 +140,19 @@
 .pn-everyday>.pn-secondary{grid-column:2}
 @media(max-width:900px){.pn-everyday{grid-template-columns:auto minmax(0,1fr)}.pn-everyday>.pn-secondary{grid-column:2}}
 @media(max-width:640px){.pn-everyday{grid-template-columns:minmax(0,1fr)}.pn-everyday .pn-shot-grid{grid-template-columns:minmax(0,1fr)}.pn-everyday>.pn-secondary{grid-column:auto}}
+
+/* Offer pricing table */
+.pn-price-table{margin-top:26px;border-top:1px solid #d9e0cf}
+.pn-price-row{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,.9fr) minmax(0,.9fr);gap:10px;align-items:baseline;padding:11px 0;border-bottom:1px solid #e3e9d8;font-size:14px}
+.pn-price-row>*{min-width:0}
+.pn-price-row span:first-child{font-weight:600}
+.pn-price-row span:nth-child(2){color:#5f7056;font-size:12px}
+.pn-price-row s{color:#8a987e}
+.pn-price-row strong{color:#1b5f3d;font-size:16px;text-align:right}
+.pn-price-row span:nth-child(3){text-align:right}
+.pn-price-head{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#69815b}
+.pn-price-head span{font-weight:600}
+.pn-price-head span:last-child{text-align:right}
+.pn-price-foot{margin-top:14px;font-size:12px;line-height:1.7;color:#65775b}
+.pn-price-foot a{color:#126247;font-weight:600}
+@media(max-width:640px){.pn-price-row{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr) minmax(0,.8fr) minmax(0,.8fr);gap:7px;font-size:13px}.pn-price-row strong{font-size:14px}}

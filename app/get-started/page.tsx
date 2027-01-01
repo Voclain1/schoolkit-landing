@@ -78,7 +78,16 @@ export default function GetStartedPage() {
       <section className="pn-section pn-offer" aria-labelledby="pn-offer-heading">
         <div className="wrap pn-offer-grid">
           <div className="pn-offer-copy"><p className="pn-eyebrow">MORE THAN A LOGIN LINK</p><h2 id="pn-offer-heading">A proper start.<br /><em>With people beside you.</em></h2><p>Moving your school’s work into a new system takes care. You won’t have to figure it all out on your own.</p><a className="pn-button pn-button-cream" href="#setup">Let’s set up your school <Arrow diagonal /></a><p className="pn-offer-small">Built around your school’s size and workflow.</p></div>
-          <div className="pn-offer-card"><div className="pn-offer-price"><div><span>YOUR FIRST TERM</span><strong>50% OFF<span> any paid plan</span></strong></div><span className="pn-offer-seal">RESUMPTION<br />OFFER</span></div><div className="pn-included">{included.map(([number, title, body]) => <div key={number}><span>{number}</span><div><h3>{title}</h3><p>{body}</p></div></div>)}</div><p className="pn-offer-note">No setup fee. No card required to talk to us. We tell you the exact amount before you start. Offer ends 31 January 2027; we may extend it. Already agreed a different offer with us? We will honour it.</p></div>
+          <div className="pn-offer-card"><div className="pn-offer-price"><div><span>YOUR FIRST TERM</span><strong>50% OFF<span> any paid plan</span></strong></div><span className="pn-offer-seal">RESUMPTION<br />OFFER</span></div><div className="pn-included">{included.map(([number, title, body]) => <div key={number}><span>{number}</span><div><h3>{title}</h3><p>{body}</p></div></div>)}</div><div className="pn-price-table" role="table" aria-label="Plan pricing per term, first term half price">
+            <div className="pn-price-row pn-price-head" role="row"><span>Plan</span><span>Students</span><span>Per term</span><span>First term</span></div>
+            <div className="pn-price-row" role="row"><span>Free</span><span>Under 100</span><span>₦0</span><strong>₦0</strong></div>
+            <div className="pn-price-row" role="row"><span>Starter</span><span>Up to 200</span><span><s>₦45,000</s></span><strong>₦22,500</strong></div>
+            <div className="pn-price-row" role="row"><span>Growth</span><span>Up to 600</span><span><s>₦90,000</s></span><strong>₦45,000</strong></div>
+            <div className="pn-price-row" role="row"><span>Professional</span><span>Up to 1,200</span><span><s>₦180,000</s></span><strong>₦90,000</strong></div>
+            <div className="pn-price-row" role="row"><span>Enterprise</span><span>Over 1,200</span><span>Custom</span><strong>Custom</strong></div>
+          </div>
+          <p className="pn-price-foot">Prices are per term. Your first term is half price; the normal price applies from your second term. <Link href="/pricing">See full pricing</Link></p>
+          <p className="pn-offer-note">No setup fee. No card required to talk to us. We tell you the exact amount before you start. Offer ends 31 January 2027; we may extend it. Already agreed a different offer with us? We will honour it.</p></div>
         </div>
       </section>
 
