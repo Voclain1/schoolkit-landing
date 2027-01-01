@@ -36,7 +36,7 @@ export default function AnnounceBar() {
   return (
     <div className="announce" role="region" aria-label="Announcement">
       <p className="announce-txt">
-        <strong>Resumption offer: free guided setup + 50% off your first term.</strong> <a href="/get-started">Get set up before resumption</a>.
+        <strong>Resumption offer: free guided setup + 50% off your first term.</strong> <a href="/get-started">Register by 31 January 2027</a>.
       </p>
       <button type="button" className="announce-x" onClick={dismiss} aria-label="Dismiss announcement">
         <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">

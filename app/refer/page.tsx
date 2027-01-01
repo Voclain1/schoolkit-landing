@@ -41,7 +41,27 @@ const FAQS = [
   {
     question: "What does the school get?",
     answer:
-      "Free guided setup — we set up their classes, fees, term dates and logo with them — plus 50% off their first term on any paid plan.",
+      "Free guided setup — we set up their classes, fees, term dates and logo with them — plus 50% off their first term on any paid plan, for schools registering by 31 January 2027 (we may extend the offer).",
+  },
+  {
+    question: "What about very large schools (over 1,200 students)?",
+    answer:
+      "Enterprise schools are priced per school, so the commission is agreed with you in writing before you make the introduction. You will always know the amount before you do the work.",
+  },
+  {
+    question: "Which schools do not earn commission?",
+    answer:
+      "Schools already registered or in talks with SchoolKit, schools on an earlier free-term founding offer, your own school, and schools you own or run. We confirm every introduction in writing before you do the work, so you know where you stand.",
+  },
+  {
+    question: "Is commission taxed?",
+    answer:
+      "Commission is paid to a bank account in your own name, net of any tax we are required by law to deduct. You are responsible for your own tax affairs.",
+  },
+  {
+    question: "Can the programme change or end?",
+    answer:
+      "We may change or close the programme with notice. Introductions we have already confirmed in writing are honoured on the terms in place when we confirmed them.",
   },
   {
     question: "How do I register as a referrer?",
@@ -95,8 +115,8 @@ export default function ReferPage() {
           </div>
           <div className="feature-card feature-card-tint pricing-offer">
             <p>
-              No payment for sign-ups alone, no self-referrals, and schools already registered or in talks with
-              SchoolKit do not earn commission — we confirm every introduction in writing before you do the work,
+              No payment for sign-ups alone, no self-referrals, and schools already registered, in talks with
+              SchoolKit, or on an earlier free-term founding offer do not earn commission — we confirm every introduction in writing before you do the work,
               so there are no surprises.
             </p>
           </div>

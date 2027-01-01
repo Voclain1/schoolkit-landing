@@ -60,7 +60,7 @@ export default function PioneerLeadForm() {
     } catch { setErrors({ form: "We could not submit your details. Check your connection and try again." }); setStatus("idle"); }
   }
 
-  if (status === "success") return <div className="pioneer-success" role="status"><span aria-hidden="true">✓</span><h3>Your school’s details have been received.</h3><p>Thank you. The SchoolKit team will contact you within two business days to understand your current workflow and arrange the next step.</p><a className="pill" href="/demo">Watch the SchoolKit walkthrough</a></div>;
+  if (status === "success") return <div className="pioneer-success" role="status"><span aria-hidden="true">✓</span><h3>Your school’s details have been received.</h3><p>Thank you. We will message you on WhatsApp the same day in working hours to book your setup slot. Want to move faster? Message us now and we will pick it up from there.</p><a className="pill" href="https://wa.me/2347049677393?text=Hello%20SchoolKit%2C%20I%20just%20submitted%20my%20school%27s%20details%20for%20guided%20setup." target="_blank" rel="noopener noreferrer" data-location="lead-success">Continue on WhatsApp</a> <a className="pill" href="/demo">Watch the walkthrough</a></div>;
 
   return <form className="pioneer-form" onSubmit={submit} onInput={onStart} noValidate>
     <div className="pioneer-form-head"><p className="eye">Free guided setup</p><h2>Let’s set up SchoolKit for your school.</h2><p>Five quick details. We will contact you on WhatsApp to arrange your free setup — classes, fees, term dates and logo, done with you.</p></div>

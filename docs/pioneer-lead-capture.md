@@ -1,4 +1,6 @@
-# Pioneer lead capture
+# Guided-setup lead capture (formerly Pioneer)
+
+> 2027-01-01: the Pioneer offer is withdrawn from the public site. `/pioneer` redirects to `/get-started` (free guided setup + 50% off first term, register by 31 Jan 2027) and `/refer` is the referral programme page. The `/api/pioneer` endpoint, form component and analytics `form_id` keep their internal names so lead tracking does not break. Do not re-send `emails/broadcasts/archive/pioneer-offer-DO-NOT-SEND.html`.
 
 `POST /api/pioneer` validates and persists Pioneer Offer leads through the
 existing server-side Resend integration. Credentials and submitted personal

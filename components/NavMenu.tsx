@@ -29,6 +29,9 @@ export default function NavMenu() {
         <Link href="/blog" className="l" onClick={close}>
           Blog
         </Link>
+        <Link href="/refer" className="l" onClick={close}>
+          Refer &amp; earn
+        </Link>
       </div>
       <a href={BRAND.signupUrl} className="pill" onClick={close}>
         Sign up your school

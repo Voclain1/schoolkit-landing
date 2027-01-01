@@ -251,9 +251,14 @@ const sections: LegalSection[] = [
           shown on our pricing page. Fee collection via Paystack, with digital receipts,
           and termly report cards on the SchoolKit template are available on every plan,
           including Free. Paid plans add report cards with the School&apos;s own logo and
-          colours, class positions and year results. The Free plan does
-          not include the private parent inbox and email announcements, except where a founding or promotional pricing agreement we have granted in
-          writing provides otherwise.
+          colours, class positions and year results. The parent portal, private
+          parent inbox and email announcements are included free on every plan,
+          including Free; only SMS and WhatsApp messaging, where a school chooses
+          to use them, are charged. Founding-school (Pioneer) terms apply only to
+          schools registered before that offer was withdrawn, or where we later
+          switch them on for a school that can show we promised it the offer
+          (for example by email, WhatsApp or newsletter). Earlier offers we made
+          to a school are honoured on the terms we made them.
         </p>
         <ul>
           <li>
