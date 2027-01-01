@@ -868,11 +868,11 @@ const sections: LegalSection[] = [
           <li>
             WhatsApp:{" "}
             <a
-              href="https://wa.me/2347049677393"
+              href="https://wa.me/2349113058451"
               target="_blank"
               rel="noopener noreferrer"
             >
-              +234 704 967 7393
+              +234 911 305 8451
             </a>
           </li>
           <li>Location: Lagos, Nigeria</li>
