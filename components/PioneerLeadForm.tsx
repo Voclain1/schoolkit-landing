@@ -73,7 +73,7 @@ export default function PioneerLeadForm() {
       <div className="website-field" aria-hidden="true"><label htmlFor="website">Website</label><input id="website" name="website" tabIndex={-1} autoComplete="off" /></div>
       <div className="field field-wide consent"><label><input type="checkbox" name="consent" aria-invalid={!!errors.consent} /> I authorise SchoolKit to contact me by WhatsApp, phone or email about setting up SchoolKit for my school.</label>{errors.consent && <span className="form-error">{errors.consent}</span>}</div>
     </div>
-    <button className="pill pioneer-submit" disabled={status === "submitting"}>{status === "submitting" ? "Sending securely…" : "Set Up My School Free"}</button>
+    <button className="pill pioneer-submit" disabled={status === "submitting"}>{status === "submitting" ? "Sending securely…" : "Set Up My School"}</button>
     <p className="privacy-note">Your details are sent securely and used only to contact you about SchoolKit setup. See our <a href="/privacy-policy">Privacy Policy</a>.</p>
   </form>;
 }

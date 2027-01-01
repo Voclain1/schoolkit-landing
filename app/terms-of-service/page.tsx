@@ -252,8 +252,8 @@ const sections: LegalSection[] = [
           and termly report cards on the SchoolKit template are available on every plan,
           including Free. Paid plans add report cards with the School&apos;s own logo and
           colours, class positions and year results. The Free plan does
-          not include the private parent inbox and email announcements, except that pioneer schools get parent
-          communication free on any plan.
+          not include the private parent inbox and email announcements, except where a founding or promotional pricing agreement we have granted in
+          writing provides otherwise.
         </p>
         <ul>
           <li>
@@ -275,7 +275,7 @@ const sections: LegalSection[] = [
           </li>
           <li>
             <strong>Price changes.</strong> We may change prices with at least 30
-            days&apos; notice before your next billing period. Pioneer and founding-school
+            days&apos; notice before your next billing period. Founding-school and promotional
             pricing, where we have granted it in writing, is honoured for as long as the
             school remains continuously subscribed.
           </li>
@@ -644,7 +644,7 @@ const sections: LegalSection[] = [
         <li>
           <strong>Entire agreement.</strong> These Terms and the{" "}
           <Link href="/privacy-policy">Privacy Policy</Link>, together with any written
-          order form or pioneer-pricing agreement we sign with you, are the entire
+          order form or founding/promotional pricing agreement we sign with you, are the entire
           agreement between us and replace any prior understanding.
         </li>
         <li>

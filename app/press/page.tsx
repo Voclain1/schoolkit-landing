@@ -106,7 +106,7 @@ export default function PressPage() {
       <section className="feature-final">
         <div className="wrap">
           <h2>Media contact</h2>
-          <p>Interviews, demo accounts and introductions to pioneer schools.</p>
+          <p>Interviews, demo accounts and introductions to partner schools.</p>
           <a href={`mailto:${BRAND.email}?subject=Press%20enquiry`} className="pill">
             {BRAND.email}
           </a>

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const STORAGE_KEY = "sk-announce-pioneer-dismissed";
+const STORAGE_KEY = "sk-announce-resumption-v1";
 
 export default function AnnounceBar() {
   const [dismissed, setDismissed] = useState(false);
@@ -36,7 +36,7 @@ export default function AnnounceBar() {
   return (
     <div className="announce" role="region" aria-label="Announcement">
       <p className="announce-txt">
-        <strong>Pioneer schools: one full term free.</strong> Guided setup included — <a href="/pioneer">set up your school free</a>.
+        <strong>Resumption offer: free guided setup + 50% off your first term.</strong> <a href="/get-started">Get set up before resumption</a>.
       </p>
       <button type="button" className="announce-x" onClick={dismiss} aria-label="Dismiss announcement">
         <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">

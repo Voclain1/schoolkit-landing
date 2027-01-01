@@ -149,11 +149,12 @@ export default function PricingPage() {
 
       <section className="feature-sec">
         <div className="wrap">
-          <h2>Pioneer offer</h2>
+          <h2>Start this term for half price</h2>
           <div className="feature-card feature-card-tint pricing-offer">
             <p>
-              Pioneer schools get one term free on any paid plan, the parent portal, private inbox and email announcements free on any plan, and HR and payroll free during the Pioneer programme, and keep
-              today&apos;s prices for as long as they stay. <Link href="/pioneer">See the Pioneer Offer</Link>.
+              Schools that start now get free guided setup and 50% off their first term on any paid plan.
+              The parent portal, private inbox and email announcements are free on any plan. HR and payroll are
+              included on paid plans. <Link href="/get-started">Get started</Link>.
             </p>
           </div>
         </div>
