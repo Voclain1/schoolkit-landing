@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 const SHORT_BOILERPLATE = BRAND.oneLiner;
 
-const LONG_BOILERPLATE = `${BRAND.name} is school management software built in ${BRAND.city} for Nigerian private schools, from Creche to SSS. It brings fee collection, result processing and report cards, attendance, a parent portal with private inbox and email announcements, staff HR and payroll, and student records into one platform designed around how Nigerian schools work: payments by direct bank transfer matched to each pupil, or through Paystack by card, transfer or USSD, digital receipts and a parent portal, CA and exam grading, and offline mode for supported tasks when the network drops. ${BRAND.name} is free for schools with up to 100 students, with paid plans from ${formatNaira(45000)} per term. Learn more at schoolkit.ng.`;
+const LONG_BOILERPLATE = `${BRAND.name} is school management software built in ${BRAND.city} for Nigerian private schools, from Creche to SSS. It brings fee collection, result processing and report cards, attendance, a parent portal with private inbox and email announcements, staff HR and payroll, and student records into one platform designed around how Nigerian schools work: payments by direct bank transfer matched to each pupil, or through Paystack by card, transfer or USSD, digital receipts and a parent portal, CA and exam grading, and offline mode for supported tasks when the network drops. ${BRAND.name} is free for schools with up to 50 students, with paid plans from ${formatNaira(45000)} per term. Learn more at schoolkit.ng.`;
 
 export default function PressPage() {
   return (

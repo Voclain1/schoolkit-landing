@@ -182,7 +182,7 @@ export default async function FeaturePage({ params }: PageProps) {
       <section className="feature-final">
         <div className="wrap">
           <h2>Ready to run your school on SchoolKit?</h2>
-          <p>Free for up to 100 students. Full setup support and a direct line to the team.</p>
+          <p>Free for up to 50 students. Full setup support and a direct line to the team.</p>
           <a href={BRAND.signupUrl} className="pill">
             Sign up your school
           </a>

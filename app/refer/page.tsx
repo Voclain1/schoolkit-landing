@@ -36,7 +36,7 @@ const FAQS = [
   {
     question: "What if the school is on the Free plan?",
     answer:
-      "Free-plan schools (up to 100 students) earn no commission while they are free. If the school upgrades to a paid plan within 12 months, you earn the commission for that plan.",
+      "Free-plan schools (up to 50 students) earn no commission while they are free. If the school upgrades to a paid plan within 12 months, you earn the commission for that plan.",
   },
   {
     question: "What does the school get?",

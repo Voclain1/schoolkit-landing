@@ -6,7 +6,7 @@ import { serializeJsonLd } from "@/lib/json-ld";
 
 const TITLE = "School Management Software Pricing in Nigeria | SchoolKit";
 const DESCRIPTION =
-  "SchoolKit pricing in Nigeria: free for up to 100 students, then from ₦45,000 per term. Compare per-term plans for private schools.";
+  "SchoolKit pricing in Nigeria: free for up to 50 students, then from ₦45,000 per term. Compare per-term plans for private schools.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -20,12 +20,12 @@ const FAQS = [
   {
     question: "How much does SchoolKit cost?",
     answer:
-      "SchoolKit is free for schools with up to 100 students. Paid plans are billed per term: Starter is ₦45,000 for up to 200 students, Growth is ₦90,000 for up to 600 students and Professional is ₦180,000 for up to 1,200 students. Larger schools get custom Enterprise pricing.",
+      "SchoolKit is free for schools with up to 50 students. Paid plans are billed per term: Starter is ₦45,000 for up to 200 students, Growth is ₦90,000 for up to 600 students and Professional is ₦180,000 for up to 1,200 students. Larger schools get custom Enterprise pricing.",
   },
   {
     question: "Is the Free plan really free?",
     answer:
-      "Yes. The Free plan has no time limit. It covers up to 100 students with student records, attendance tracking, basic fee tracking, and fee collection by direct bank transfer or Paystack, with digital receipts. It also includes your own school website, with a cover photo, a welcome line and an About us section, and a parent portal where parents see fees, results and announcements.",
+      "Yes. The Free plan has no time limit. It covers up to 50 students with student records, attendance tracking, basic fee tracking, and fee collection by direct bank transfer or Paystack, with digital receipts. It also includes your own school website, with a cover photo, a welcome line and an About us section, and a parent portal where parents see fees, results and announcements.",
   },
   {
     question: "Do we get a school website on the Free plan?",
@@ -91,7 +91,7 @@ export default function PricingPage() {
           <div className="eye">Pricing</div>
           <h1>Simple, honest pricing for Nigerian schools</h1>
           <p className="feature-lede">
-            Free for up to 100 students. Paid plans are billed per term, sized by the number of students, with no hidden SchoolKit fees. Paystack transaction charges apply only to online payments through Paystack; direct bank transfer to your school account has no Paystack charge. Pay yearly and save 10%.
+            Free for up to 50 students. Paid plans are billed per term, sized by the number of students, with no hidden SchoolKit fees. Paystack transaction charges apply only to online payments through Paystack; direct bank transfer to your school account has no Paystack charge. Pay yearly and save 10%.
           </p>
         </div>
       </section>
@@ -152,8 +152,7 @@ export default function PricingPage() {
           <h2>Start this term for half price</h2>
           <div className="feature-card feature-card-tint pricing-offer">
             <p>
-              Schools that register by 31 January 2027 get free guided setup and 50% off their first term on any paid plan (we may extend the offer). The parent portal, private inbox and email announcements are free on any plan; only SMS and WhatsApp messaging are charged. HR and payroll are
-              included on paid plans. Already agreed a different offer with us? We will honour it — message us. <Link href="/get-started">Get started</Link>.
+              Schools that register by 31 January 2027 get free guided setup and 50% off their first term on any paid plan (we may extend the offer). The parent portal, private inbox and email announcements are free on any plan; only SMS and WhatsApp messaging are charged. HR/payroll, Branches, Smart Attendance gate QR, ID cards, CBT and AI features are included on paid plans. Already agreed a different offer with us? We will honour it — message us. <Link href="/get-started">Get started</Link>.
             </p>
           </div>
         </div>
@@ -183,7 +182,7 @@ export default function PricingPage() {
       <section className="feature-final">
         <div className="wrap">
           <h2>Start free today</h2>
-          <p>Free for up to 100 students. Upgrade only when your school is ready.</p>
+          <p>Free for up to 50 students. Upgrade only when your school is ready.</p>
           <a href={BRAND.signupUrl} className="pill">
             Sign up your school
           </a>

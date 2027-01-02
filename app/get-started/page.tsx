@@ -9,7 +9,7 @@ const URL = "https://schoolkit.ng/get-started";
 const TITLE = "Get Started with SchoolKit | Free Guided Setup + 50% Off First Term";
 const DESCRIPTION = "Free guided setup and 50% off your first term for Nigerian private schools, Creche to SSS. We set up your classes, fees, term dates and logo with you.";
 const faqs = [
-  ["What does the resumption offer include?", "Free guided setup, plus 50% off your first term on any paid plan, for schools that register by 31 January 2027 (we may extend the offer). Schools with up to 100 students can start on the Free plan. We tell you the exact amount for your school before you start. Already agreed a different offer with us? We will honour it — message us on WhatsApp."],
+  ["What does the resumption offer include?", "Free guided setup, plus 50% off your first term on any paid plan, for schools that register by 31 January 2027 (we may extend the offer). Schools with up to 50 students can start on the Free plan. We tell you the exact amount for your school before you start. Already agreed a different offer with us? We will honour it — message us on WhatsApp."],
   ["Do we need a payment card to start?", "No. A card is not required to talk to us or to begin your guided setup."],
   ["Do we get a school website?", "Yes. Every school gets its own website at yourschool.schoolkit.ng, with a cover photo, welcome and About us, and a parent portal for fees, results and announcements. Both are free on every plan."],
   ["Will someone help us set it up?", "Yes. We set up your classes, fees, term dates and logo with you. Guided setup access lasts 60 minutes and every action is audited."],
@@ -60,7 +60,7 @@ export default function GetStartedPage() {
           </div>
           <DashboardPreview />
         </div>
-        <div className="wrap pn-facts"><div><strong>50% off first term</strong><span>On any paid plan</span></div><div><strong>Free guided setup</strong><span>Set up alongside our team</span></div><div><strong>Free up to 100 students</strong><span>Start small, grow when ready</span></div><div><span className="pn-made">MADE FOR NIGERIAN<br /><b>PRIVATE SCHOOLS.</b></span></div></div>
+        <div className="wrap pn-facts"><div><strong>50% off first term</strong><span>On any paid plan</span></div><div><strong>Free guided setup</strong><span>Set up alongside our team</span></div><div><strong>Free up to 50 students</strong><span>Start small, grow when ready</span></div><div><span className="pn-made">MADE FOR NIGERIAN<br /><b>PRIVATE SCHOOLS.</b></span></div></div>
       <div className="wrap pn-proof"><p><strong>Real setup, done with the school:</strong> an 800-student school in Onne configured with 16 classes, fees for every class, term dates and logo.</p></div>
       </section>
 
@@ -80,7 +80,7 @@ export default function GetStartedPage() {
           <div className="pn-offer-copy"><p className="pn-eyebrow">MORE THAN A LOGIN LINK</p><h2 id="pn-offer-heading">A proper start.<br /><em>With people beside you.</em></h2><p>Moving your school’s work into a new system takes care. You won’t have to figure it all out on your own.</p><a className="pn-button pn-button-cream" href="#setup">Let’s set up your school <Arrow diagonal /></a><p className="pn-offer-small">Built around your school’s size and workflow.</p></div>
           <div className="pn-offer-card"><div className="pn-offer-price"><div><span>YOUR FIRST TERM</span><strong>50% OFF<span> any paid plan</span></strong></div><span className="pn-offer-seal">RESUMPTION<br />OFFER</span></div><div className="pn-included">{included.map(([number, title, body]) => <div key={number}><span>{number}</span><div><h3>{title}</h3><p>{body}</p></div></div>)}</div><div className="pn-price-table" role="table" aria-label="Plan pricing per term, first term half price">
             <div className="pn-price-row pn-price-head" role="row"><span>Plan</span><span>Students</span><span>Per term</span><span>First term</span></div>
-            <div className="pn-price-row" role="row"><span>Free</span><span>Under 100</span><span>₦0</span><strong>₦0</strong></div>
+            <div className="pn-price-row" role="row"><span>Free</span><span>Up to 50</span><span>₦0</span><strong>₦0</strong></div>
             <div className="pn-price-row" role="row"><span>Starter</span><span>Up to 200</span><span><s>₦45,000</s></span><strong>₦22,500</strong></div>
             <div className="pn-price-row" role="row"><span>Growth</span><span>Up to 600</span><span><s>₦90,000</s></span><strong>₦45,000</strong></div>
             <div className="pn-price-row" role="row"><span>Professional</span><span>Up to 1,200</span><span><s>₦180,000</s></span><strong>₦90,000</strong></div>

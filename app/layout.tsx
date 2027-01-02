@@ -31,7 +31,7 @@ const DESCRIPTION =
   "School management software for Nigerian private schools, Creche to SSS. Stop chasing fees: instalments, report cards, attendance, parents, HR and payroll in one place. Free guided setup and 50% off your first term for schools that start now.";
 const OG_TITLE = "SchoolKit — Run Your School. Not Your Spreadsheets.";
 const OG_DESCRIPTION =
-  "Stop chasing fees. Fees and instalments, report cards, attendance, parents and staff payroll together, Creche to SSS. Free for up to 100 students.";
+  "Stop chasing fees. Fees and instalments, report cards, attendance, parents and staff payroll together, Creche to SSS. Free for up to 50 students.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

@@ -186,7 +186,7 @@ export default async function BlogPostPage({ params }: PageProps) {
 
         <div className="blog-cta">
           <h3>Ready to run your school on SchoolKit?</h3>
-          <p>Free for up to 100 students, with full setup support and a direct line to the team.</p>
+          <p>Free for up to 50 students, with full setup support and a direct line to the team.</p>
           <a href={BRAND.signupUrl} className="pill">
             Sign up your school
           </a>{" "}

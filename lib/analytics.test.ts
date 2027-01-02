@@ -94,9 +94,9 @@ test("campaignParamsFromUrl keeps safe campaign content", () => {
 });
 
 test("schoolSizeBand maps student counts onto the pricing bands", () => {
-  assert.equal(schoolSizeBand(1), "1-100");
-  assert.equal(schoolSizeBand(100), "1-100");
-  assert.equal(schoolSizeBand(101), "101-200");
+  assert.equal(schoolSizeBand(1), "1-50");
+  assert.equal(schoolSizeBand(50), "1-50");
+  assert.equal(schoolSizeBand(101), "51-200");
   assert.equal(schoolSizeBand(600), "201-600");
   assert.equal(schoolSizeBand(1200), "601-1200");
   assert.equal(schoolSizeBand(5000), "1200+");

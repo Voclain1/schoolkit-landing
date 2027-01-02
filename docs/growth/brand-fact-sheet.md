@@ -16,11 +16,11 @@ SchoolKit (one word, capital S and K). Never "School Kit" or "Schoolkit".
 
 ## Short description (about 300 characters)
 
-> SchoolKit is school management software for Nigerian private schools: fee collection via Paystack, results and report cards, attendance and a parent portal, built to work offline. Free for up to 100 students; paid plans from ₦45,000 per term.
+> SchoolKit is school management software for Nigerian private schools: fee collection via Paystack, results and report cards, attendance and a parent portal, built to work offline. Free for up to 50 students; paid plans from ₦45,000 per term.
 
 ## Long description
 
-> SchoolKit is school management software built in Lagos for Nigerian private nursery, primary and secondary schools. It brings fee collection, result processing and report cards, attendance, parent communication and student records into one platform designed around how Nigerian schools work: payments through Paystack by card, transfer or USSD, digital receipts and a parent portal, CA and exam grading, and an offline mode for when the network drops. SchoolKit is free for schools with up to 100 students, with paid plans from ₦45,000 per term.
+> SchoolKit is school management software built in Lagos for Nigerian private nursery, primary and secondary schools. It brings fee collection, result processing and report cards, attendance, parent communication and student records into one platform designed around how Nigerian schools work: payments through Paystack by card, transfer or USSD, digital receipts and a parent portal, CA and exam grading, and an offline mode for when the network drops. SchoolKit is free for schools with up to 50 students, with paid plans from ₦45,000 per term.
 
 ## Facts
 
