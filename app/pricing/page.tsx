@@ -25,7 +25,7 @@ const FAQS = [
   {
     question: "Is the Free plan really free?",
     answer:
-      "Yes. The Free plan has no time limit. It covers up to 100 students with student records, attendance tracking, basic fee tracking, and fee collection via Paystack with digital receipts. It also includes your own school website, with a cover photo, a welcome line and an About us section, and a parent portal where parents see fees, results and announcements.",
+      "Yes. The Free plan has no time limit. It covers up to 100 students with student records, attendance tracking, basic fee tracking, and fee collection by direct bank transfer or Paystack, with digital receipts. It also includes your own school website, with a cover photo, a welcome line and an About us section, and a parent portal where parents see fees, results and announcements.",
   },
   {
     question: "Do we get a school website on the Free plan?",
@@ -44,7 +44,7 @@ const FAQS = [
   {
     question: "Are there hidden fees?",
     answer:
-      "No hidden SchoolKit fees. Paystack transaction charges apply to online payments. Email and in-app messages to parents are free on every plan; only SMS and WhatsApp messaging are charged, where your school chooses to use them. We state both plainly before you subscribe.",
+      "No hidden SchoolKit fees. Paystack transaction charges apply only to online payments through Paystack; direct bank transfer to your school account has no Paystack charge. Email and in-app messages to parents are free on every plan; only SMS and WhatsApp messaging are charged, where your school chooses to use them. We state both plainly before you subscribe.",
   },
   {
     question: "Is there an extra charge for the student wallet?",
@@ -91,7 +91,7 @@ export default function PricingPage() {
           <div className="eye">Pricing</div>
           <h1>Simple, honest pricing for Nigerian schools</h1>
           <p className="feature-lede">
-            Free for up to 100 students. Paid plans are billed per term, sized by the number of students, with no hidden SchoolKit fees. Paystack transaction charges apply to online payments. Pay yearly and save 10%.
+            Free for up to 100 students. Paid plans are billed per term, sized by the number of students, with no hidden SchoolKit fees. Paystack transaction charges apply only to online payments through Paystack; direct bank transfer to your school account has no Paystack charge. Pay yearly and save 10%.
           </p>
         </div>
       </section>
