@@ -51,7 +51,7 @@ export default function AboutPage() {
             instead of terms, card payments instead of transfers, and nothing that works when the network drops.
           </p>
           <p>
-            SchoolKit is built from scratch in Lagos for Nigerian schools. Fees are collected through Paystack by card,
+            SchoolKit is built from scratch in Lagos for Nigerian schools. Fees are collected by direct bank transfer matched to each pupil, or through Paystack by card,
             transfer or USSD. Results follow the CA and exam structures Nigerian schools use. Parents see fees, receipts,
             results and announcements in the parent portal. Offline mode covers supported tasks and syncs when
             the connection returns.

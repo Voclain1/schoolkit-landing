@@ -47,7 +47,7 @@ export const PLANS: Plan[] = [
     pricePerTerm: 0,
     maxStudents: 100,
     summary:
-      "Student records, attendance tracking, basic fee tracking, fee collection via Paystack with instant digital receipts, termly report cards on the SchoolKit template, your own school website with a cover photo, welcome and About us, and a parent portal for fees, results and announcements, with private inbox and email announcements included free.",
+      "Student records, attendance tracking, basic fee tracking, fee collection by direct bank transfer or Paystack, with instant digital receipts, termly report cards on the SchoolKit template, your own school website with a cover photo, welcome and About us, and a parent portal for fees, results and announcements, with private inbox and email announcements included free.",
   },
   {
     name: "Starter",
