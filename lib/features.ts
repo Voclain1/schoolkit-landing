@@ -138,7 +138,7 @@ export const FEATURES: Feature[] = [
       {
         question: "How much does school fees software cost in Nigeria?",
         answer:
-          "SchoolKit is free for schools with up to 100 students. Paid plans start at ₦45,000 per term for up to 200 students, which includes Paystack fee collection, receipts and report cards. The parent portal, private parent inbox and email announcements are free on every plan, including Free; only SMS and WhatsApp messaging are charged.",
+          "SchoolKit is free for schools with up to 50 students. Paid plans start at ₦45,000 per term for up to 200 students, which includes Paystack fee collection, receipts and report cards. The parent portal, private parent inbox and email announcements are free on every plan, including Free; only SMS and WhatsApp messaging are charged.",
       },
     ],
     relatedPosts: [
@@ -437,7 +437,7 @@ export const FEATURES: Feature[] = [
       },
       {
         question: "Is attendance tracking included in the free plan?",
-        answer: "Yes. Attendance and fee tracking are included in SchoolKit's Free plan for schools with up to 100 students.",
+        answer: "Yes. Attendance and fee tracking are included in SchoolKit's Free plan for schools with up to 50 students.",
       },
     ],
     relatedPosts: [
@@ -527,7 +527,7 @@ export const FEATURES: Feature[] = [
       {
         question: "Is the parent portal free?",
         answer:
-          "Yes. The parent portal, private inbox and email announcements are included free on every plan, including the Free plan for schools with up to 100 students. Only SMS and WhatsApp messaging are charged. It sits on your school's own free website at yourschool.schoolkit.ng.",
+          "Yes. The parent portal, private inbox and email announcements are included free on every plan, including the Free plan for schools with up to 50 students. Only SMS and WhatsApp messaging are charged. It sits on your school's own free website at yourschool.schoolkit.ng.",
       },
       {
         question: "Can parents pay fees from the portal?",

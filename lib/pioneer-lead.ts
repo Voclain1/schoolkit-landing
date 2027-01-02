@@ -1,5 +1,5 @@
 export const ROLES = ["Proprietor/Owner", "Director", "Principal", "Administrator", "Bursar/Accountant", "Other"] as const;
-export const SCHOOL_SIZES = ["1-100", "101-200", "201-600", "601-1200", "1200+"] as const;
+export const SCHOOL_SIZES = ["1-50", "51-200", "201-600", "601-1200", "1200+"] as const;
 export const SCHOOL_LEVELS = ["Creche", "Reception", "KG", "Nursery", "Primary", "Junior Secondary", "Senior Secondary"] as const;
 export const CURRENT_METHODS = ["Paper records", "Excel/Google Sheets", "Existing school software", "A mixture"] as const;
 /** Self-reported discovery channel. Optional, because analytics cannot see AI or word-of-mouth referrals. */

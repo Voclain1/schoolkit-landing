@@ -35,7 +35,7 @@ Log every target, the date pitched and the outcome in one sheet.
 >
 > I'm [your name], [title] at SchoolKit, a school management platform built in Lagos for Nigerian private schools. If you update the list, SchoolKit may be useful to your readers for three reasons:
 >
-> - **Published, per-term pricing:** free for up to 100 students, then from ₦45,000 per term. Few products on the list publish prices.
+> - **Published, per-term pricing:** free for up to 50 students, then from ₦45,000 per term. Few products on the list publish prices.
 > - **Built for how Nigerian schools collect fees:** Paystack card, transfer and USSD payments, part payments and automatic receipts, with receipts and notices sent on WhatsApp.
 > - **Offline mode:** attendance, payments and records keep working when the network drops.
 >

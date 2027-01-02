@@ -246,7 +246,7 @@ const sections: LegalSection[] = [
       <>
         <p>
           SchoolKit is priced per academic term, with a discount for annual payment.
-          Current published plans are Free (up to 100 students), Starter, Growth,
+          Current published plans are Free (up to 50 students), Starter, Growth,
           Professional and Enterprise, each with its own student cap and feature set as
           shown on our pricing page. Fee collection via Paystack, with digital receipts,
           and termly report cards on the SchoolKit template are available on every plan,

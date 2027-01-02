@@ -83,7 +83,7 @@ Fired by [lib/analytics.ts](../lib/analytics.ts) via `trackEvent`, always
 WhatsApp number, so the band is absent today; add the attribute (or a
 school-size field that sets it) and the parameter starts flowing with no code
 change here. `schoolSizeBand()` in `lib/analytics.ts` maps a student count onto
-the bands used by the pricing tiers: `1-100`, `101-200`, `201-600`,
+the bands used by the pricing tiers: `1-50`, `51-200`, `201-600`,
 `601-1200`, `1200+`.
 
 Every event normally also carries `page_location`, `page_path`, `page_title` and, when

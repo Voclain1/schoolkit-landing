@@ -70,7 +70,7 @@ export default function FeaturesPage() {
 
       <section className="feature-final">
         <div className="wrap">
-          <h2>Free for schools with up to 100 students</h2>
+          <h2>Free for schools with up to 50 students</h2>
           <p>Sign up and we&apos;ll help you set up, or tell us what you need first.</p>
           <a href={BRAND.signupUrl} className="pill">
             Sign up your school

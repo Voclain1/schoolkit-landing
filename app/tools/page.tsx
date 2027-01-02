@@ -47,7 +47,7 @@ export default function ToolsPage() {
       <section className="feature-final">
         <div className="wrap">
           <h2>Want it all done automatically?</h2>
-          <p>SchoolKit runs fees, results and attendance for the whole school. Free for up to 100 students.</p>
+          <p>SchoolKit runs fees, results and attendance for the whole school. Free for up to 50 students.</p>
           <Link href="/features" className="pill">
             Explore SchoolKit
           </Link>

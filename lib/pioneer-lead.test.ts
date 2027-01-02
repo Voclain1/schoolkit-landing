@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { isConfirmedPioneerSubmission, isPioneerHoneypot, validatePioneerLead } from "./pioneer-lead.ts";
 
-const valid = { schoolName: "Example School", city: "Lagos", state: "Lagos", name: "Ada Okafor", role: "Proprietor/Owner", email: "ada@example.sch.ng", whatsapp: "+234 800 000 0000", schoolSizeBand: "101-200", schoolLevels: ["Primary"], currentMethod: "A mixture", biggestChallenge: "Fees", preferredStart: "This term", consent: true, utmSource: "facebook", utmCampaign: "pioneer_offer_2026" };
+const valid = { schoolName: "Example School", city: "Lagos", state: "Lagos", name: "Ada Okafor", role: "Proprietor/Owner", email: "ada@example.sch.ng", whatsapp: "+234 800 000 0000", schoolSizeBand: "51-200", schoolLevels: ["Primary"], currentMethod: "A mixture", biggestChallenge: "Fees", preferredStart: "This term", consent: true, utmSource: "facebook", utmCampaign: "pioneer_offer_2026" };
 
 test("accepts the approved pioneer fields and campaign attribution", () => {
   const result = validatePioneerLead(valid);

@@ -31,7 +31,7 @@ export type AnalyticsEventName =
   | "tool_used";
 
 /** Student-count bands, mirroring the pricing tiers on the homepage. */
-export type SchoolSizeBand = "1-100" | "101-200" | "201-600" | "601-1200" | "1200+";
+export type SchoolSizeBand = "1-50" | "51-200" | "201-600" | "601-1200" | "1200+";
 
 export interface AnalyticsParams {
   /** Origin + path of the current page, with only utm_* query params kept. */
@@ -139,8 +139,8 @@ export function sanitizeParams(
 /** Maps a student count onto the pricing bands. */
 export function schoolSizeBand(students: number): SchoolSizeBand | undefined {
   if (!Number.isFinite(students) || students <= 0) return undefined;
-  if (students <= 100) return "1-100";
-  if (students <= 200) return "101-200";
+  if (students <= 50) return "1-50";
+  if (students <= 200) return "51-200";
   if (students <= 600) return "201-600";
   if (students <= 1200) return "601-1200";
   return "1200+";

@@ -81,7 +81,7 @@ export default function AboutPage() {
               <tr><th scope="row">Product</th><td>{BRAND.category}</td></tr>
               <tr><th scope="row">For</th><td>Private nursery, primary and secondary schools in Nigeria</td></tr>
               <tr><th scope="row">Based in</th><td>{BRAND.city}, {BRAND.country}</td></tr>
-              <tr><th scope="row">Pricing</th><td>Free up to 100 students; paid plans from ₦45,000 per term (<Link href="/pricing">see pricing</Link>)</td></tr>
+              <tr><th scope="row">Pricing</th><td>Free up to 50 students; paid plans from ₦45,000 per term (<Link href="/pricing">see pricing</Link>)</td></tr>
               <tr><th scope="row">Works on</th><td>Any web browser; offline mode for supported tasks</td></tr>
               <tr><th scope="row">Contact</th><td><a href={`mailto:${BRAND.email}`}>{BRAND.email}</a></td></tr>
             </tbody>
@@ -96,7 +96,7 @@ export default function AboutPage() {
       <section className="feature-final">
         <div className="wrap">
           <h2>See it for yourself</h2>
-          <p>Watch the 2-minute walkthrough, or start free for up to 100 students.</p>
+          <p>Watch the 2-minute walkthrough, or start free for up to 50 students.</p>
           <Link href="/demo" className="pill">
             Watch the demo
           </Link>

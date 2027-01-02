@@ -45,7 +45,7 @@ export const PLANS: Plan[] = [
   {
     name: "Free",
     pricePerTerm: 0,
-    maxStudents: 100,
+    maxStudents: 50,
     summary:
       "Student records, attendance tracking, basic fee tracking, fee collection by direct bank transfer or Paystack, with instant digital receipts, termly report cards on the SchoolKit template, your own school website with a cover photo, welcome and About us, and a parent portal for fees, results and announcements, with private inbox and email announcements included free.",
   },
@@ -54,7 +54,7 @@ export const PLANS: Plan[] = [
     pricePerTerm: 45000,
     maxStudents: 200,
     summary:
-      "Everything in Free, plus report cards with your logo and colours, class positions and year results, staff HR with leave and payroll, a finance dashboard, offline mode for supported tasks, and news and quick facts on your school website.",
+      "Everything in Free, plus branded report cards, AI comment/marking drafts, staff HR and payroll, Branches, Smart Attendance gate QR and ID cards, CBT, section settlement routing, AI assistant, a finance dashboard, and news and quick facts on your school website.",
   },
   {
     name: "Growth",
